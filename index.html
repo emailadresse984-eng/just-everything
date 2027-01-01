@@ -72,16 +72,16 @@ input[type=range]{width:100%;height:32px;accent-color:var(--go)}
 #kMark .ziel::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--f);opacity:0;animation:kp 2s ease-out infinite}@keyframes kp{0%{transform:none;opacity:.5}70%,100%{transform:scale(2.4);opacity:0}}
 #kTip{position:absolute;left:0;top:0;z-index:3;padding:8px 13px;border-radius:10px;background:#1d2430;color:#fff;font-size:15px;line-height:1.1;white-space:nowrap;pointer-events:none;box-shadow:0 6px 18px rgba(25,35,55,.25);opacity:0;visibility:hidden;will-change:transform;text-shadow:none}#kTip.an{opacity:1;visibility:visible;transition:opacity .1s}
 .inv p{margin:0;color:var(--ink);font-size:19px}#bagd{min-height:24px;color:var(--dim)!important}
-#bag .inv{background:rgba(14,12,32,.52);width:min(680px,96vw);max-height:98vh;padding:12px 18px;gap:8px}#bagh{display:flex;align-items:baseline;gap:18px}#bag h2{margin:0}#bagl{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:min(100%,calc((100vh - 262px)*.82));margin:0 auto;padding:3px;touch-action:none;user-select:none}#bagz{font-size:17px!important;color:var(--dim)!important}#bagk{display:flex;gap:8px}#bagk .b{flex:1}#bagk .b:disabled{opacity:.45}#bagm{position:fixed;z-index:40;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.6))}#bagm[hidden]{display:none}@media(max-width:620px),(max-height:470px){#bagl{grid-template-columns:repeat(5,1fr);gap:3px}#bag .inv{padding:6px 10px;gap:4px}#bag h2{font-size:18px}#bagl{width:min(100%,calc((100vh - 214px)*.82))}#bag p{font-size:14px!important}#bagd{min-height:17px}#bagk .b{padding:4px 8px;font-size:15px}#bag .slot{padding:1px}}@media(max-width:620px) and (orientation:portrait){#bagl{grid-template-columns:repeat(6,1fr);gap:4px}}
+#bag .inv{background:rgba(14,12,32,.52);width:min(680px,96vw);max-height:98vh;padding:12px 18px;gap:8px}#bagh{display:flex;align-items:baseline;gap:18px}#bag h2{margin:0}#bag.gross .inv{width:min(1240px,97vw)}#bag.gross #bagl{grid-template-columns:repeat(10,1fr);width:min(100%,calc((100vh - 262px)*1.64))}#bagl{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:min(100%,calc((100vh - 262px)*.82));margin:0 auto;padding:3px;touch-action:none;user-select:none}#bagz{font-size:17px!important;color:var(--dim)!important}#bagk{display:flex;gap:8px}#bagk .b{flex:1}#bagk .b:disabled{opacity:.45}#bagm{position:fixed;z-index:40;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.6))}#bagm[hidden]{display:none}@media(max-width:620px),(max-height:470px){#bagl{grid-template-columns:repeat(5,1fr);gap:3px}#bag .inv{padding:6px 10px;gap:4px}#bag h2{font-size:18px}#bagl{width:min(100%,calc((100vh - 214px)*.82))}#bag p{font-size:14px!important}#bagd{min-height:17px}#bagk .b{padding:4px 8px;font-size:15px}#bag .slot{padding:1px}}@media(max-width:620px) and (orientation:portrait){#bagl{grid-template-columns:repeat(6,1fr);gap:4px}}
 .slot{position:relative;aspect-ratio:1;border:0;padding:4px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 2px rgba(255,243,220,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:15px;line-height:1}
 .slot{color:inherit;font:inherit;cursor:pointer;min-width:0}.slot canvas{width:72%;aspect-ratio:1;margin-top:-6%;pointer-events:none}.slot b{position:absolute;right:3px;bottom:2px;min-width:1.1em;padding:1px 4px;text-align:right;font-weight:400;font-size:clamp(13px,2.1vmin,20px);line-height:1;color:#fff;background:rgba(10,8,26,.78);pointer-events:none}.slot b:empty{display:none}.slot.leer{background:rgba(255,255,255,.03);box-shadow:inset 0 0 0 2px rgba(255,243,220,.11)}.slot.voll b{color:var(--go)}.slot.wahl,.slot.ziel{background:rgba(255,203,82,.3)!important;box-shadow:inset 0 0 0 3px var(--go)!important}.slot:hover,.slot:focus{background:rgba(255,203,82,.16);box-shadow:inset 0 0 0 2px var(--go);outline:0}
 .slot u{position:absolute;left:3px;top:2px;padding:1px 5px;font-size:clamp(13px,2vmin,18px);line-height:1;text-decoration:none;background:rgba(10,8,26,.78);color:var(--ink);pointer-events:none}.slot.hand{background:rgba(255,203,82,.3)!important;box-shadow:inset 0 0 0 3px var(--go)!important}.slot.hand u{background:var(--go);color:var(--goi)}.slot.aus canvas{opacity:.35}
 #schnell{left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px;padding:5px;background:rgba(18,15,38,.5);box-shadow:0 0 0 2px rgba(255,243,220,.32)}#schnell .slot{width:62px;pointer-events:auto}#schnell .slot.hand{transform:translateY(-4px)}
 #bagq{font-size:17px}#bagz{flex:1 1 68%}#bags{display:flex;gap:5px;align-self:center;user-select:none}#bags .slot{width:clamp(42px,8.6vmin,56px);padding:2px}#bagh{flex-wrap:wrap}
-#talente{gap:0;padding:8px}#talente .inv{width:min(1060px,97vw);height:min(720px,calc(100vh - 16px));padding:14px 18px;gap:10px;background:rgba(14,12,32,.84)}#taK{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}#taK p{display:flex;align-items:center;gap:10px;font-size:23px;color:var(--dim)}#taP{min-width:44px;padding:3px 10px;text-align:center;font-size:30px;line-height:1.1;color:var(--dim);background:rgba(8,6,20,.7);box-shadow:inset 0 0 0 2px rgba(255,243,220,.25)}#taK .da{color:var(--ink)}.da #taP{color:var(--goi);background:var(--go);box-shadow:none;text-shadow:none}#taZu{justify-self:end;min-height:40px;padding:5px 16px;font-size:21px}
-#taS{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}#taS section{--s:#7fd08a;min-width:0;display:flex;flex-direction:column;background:radial-gradient(90% 70% at 50% 0,rgba(70,150,90,.3),transparent),rgba(6,5,16,.5);box-shadow:inset 0 0 0 2px rgba(127,208,138,.28)}#taS section+section{--s:#ff7a6b;background:radial-gradient(90% 70% at 50% 0,rgba(180,50,45,.3),transparent),rgba(6,5,16,.5);box-shadow:inset 0 0 0 2px rgba(255,122,107,.28)}#taS h3{margin:0;padding:8px 0 0;text-align:center;font-size:30px;line-height:1;font-weight:400;color:var(--s)}.tb2{position:relative;flex:1;min-height:0;container-type:size}.tb2>svg{position:absolute;inset:0;width:100%;height:100%}.tb2 line{stroke:#8d88a8;stroke-opacity:.3;stroke-width:2;vector-effect:non-scaling-stroke}.tb2 line.frei{stroke:var(--go);stroke-opacity:.6}.tb2 line.hat{stroke:var(--go);stroke-opacity:1;stroke-width:3}
-.tk{position:absolute;width:min(17cqh,19cqw);aspect-ratio:1;padding:0;border:0;border-radius:50%;transform:translate(-50%,-50%);background:#14121f;box-shadow:0 0 0 2px #4b4860,inset 0 2px 8px #000}i.tk{width:min(12cqh,14cqw)}button.tk{cursor:pointer;background:radial-gradient(circle at 50% 30%,#3a3658,#15122a);box-shadow:0 0 0 3px #6d6986,0 4px 10px rgba(0,0,0,.6),inset 0 0 0 2px #0b0916}.tk svg{position:absolute;inset:11%;width:78%;height:78%;filter:grayscale(1) brightness(.72)}.tk.frei svg,.tk.hat svg{filter:none}button.tk.frei{box-shadow:0 0 0 3px #8fe39a,0 0 18px rgba(127,230,145,.55),inset 0 0 0 2px #0b0916}button.tk.hat{background:radial-gradient(circle at 50% 30%,#6a5730,#241a10);box-shadow:0 0 0 3px var(--go),0 0 16px rgba(255,203,82,.45),inset 0 0 0 2px #0b0916}.tk b{position:absolute;right:-14%;bottom:-12%;padding:1px 5px;font-size:clamp(11px,min(4.2cqh,7cqw),20px);line-height:1.1;font-weight:400;color:#c9c5da;background:#0b0916;box-shadow:0 0 0 1px #55516b}.tk.hat b{color:var(--go)}.tk.frei b{color:#8fe39a}button.tk:hover,button.tk:focus-visible{outline:3px solid #fff;outline-offset:4px}
-#taI{display:grid;grid-template-columns:1fr auto;align-content:center;gap:2px 16px;min-height:66px;padding:7px 14px;font-size:20px;line-height:1.15;background:rgba(6,5,16,.55)}#taI b{font-weight:400;font-size:25px;color:var(--go)}#taI span{grid-row:2;grid-column:1/-1}#taI span:only-child{grid-row:1;color:var(--dim)}#taI em{font-style:normal;color:var(--dim)}@media(max-width:620px){#talente .inv{padding:10px}#taK h2{font-size:26px}#taK p{font-size:18px}#taP{font-size:22px;min-width:32px}#taS{gap:6px}#taI{grid-template-columns:1fr;min-height:130px}#taI span{grid-row:auto}}@media(max-height:470px){#talente .inv{padding:6px 12px;gap:5px}#taK h2{font-size:24px}#taP{font-size:22px}#taZu{min-height:32px}#taS h3{font-size:20px;padding-top:4px}#taI{min-height:50px;padding:3px 10px;font-size:16px}#taI b{font-size:18px}}
+#talente{gap:0;padding:6px}#talente .inv{width:calc(100vw - 12px);height:calc(100vh - 12px);padding:12px 16px;gap:6px;background:rgba(8,6,20,.88);box-shadow:none}#taK{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}#taK p{display:flex;align-items:center;gap:10px;font-size:23px;color:var(--dim)}#taP{min-width:44px;padding:3px 10px;text-align:center;font-size:30px;line-height:1.1;color:var(--dim);background:rgba(8,6,20,.7);box-shadow:inset 0 0 0 2px rgba(255,243,220,.25)}#taK .da{color:var(--ink)}.da #taP{color:var(--goi);background:var(--go);box-shadow:none;text-shadow:none}#taZu{justify-self:end;min-height:40px;padding:5px 16px;font-size:21px}
+#taS{flex:1;min-height:0;display:grid;grid-template-columns:1fr .56fr 1fr;gap:10px}#taS section{--s:#7fd08a;min-width:0;display:flex;flex-direction:column}#taS section:last-child{--s:#ff7a6b}#taS section.mitte{--s:#ffcb52;align-items:stretch}#taS section.mitte .tb2{flex:0 0 58%;margin-top:6px}#taS section.mitte h3{padding-top:8px}#taE{align-self:center;width:min(11vh,84px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;font-size:min(5.4vh,36px);line-height:1;color:var(--goi);background:radial-gradient(circle at 50% 30%,#ffe08a,#e0a33a);box-shadow:0 0 0 3px #6a4a16,0 0 0 6px rgba(255,203,82,.35),0 4px 14px #000;text-shadow:none}#taS h3{margin:0;padding:8px 0 0;text-align:center;font-size:30px;line-height:1;font-weight:400;color:var(--s)}.tb2{position:relative;flex:1;min-height:0;container-type:size}.tb2>svg{position:absolute;inset:0;width:100%;height:100%}.tb2 line{stroke:#8d88a8;stroke-opacity:.3;stroke-width:2;vector-effect:non-scaling-stroke}.tb2 line.frei{stroke:var(--go);stroke-opacity:.6}.tb2 line.hat{stroke:var(--go);stroke-opacity:1;stroke-width:3}
+.tk{position:absolute;width:min(11.5cqh,17cqw);aspect-ratio:1;padding:0;border:0;border-radius:50%;transform:translate(-50%,-50%);background:#14121f;box-shadow:0 0 0 2px #4b4860,inset 0 2px 8px #000}i.tk{width:min(8.5cqh,13cqw)}button.tk{cursor:pointer;background:radial-gradient(circle at 50% 30%,#3a3658,#15122a);box-shadow:0 0 0 3px #6d6986,0 4px 10px rgba(0,0,0,.6),inset 0 0 0 2px #0b0916}.tk svg{position:absolute;inset:11%;width:78%;height:78%;filter:grayscale(1) brightness(.72)}.tk.frei svg,.tk.hat svg{filter:none}button.tk.frei{box-shadow:0 0 0 3px #8fe39a,0 0 18px rgba(127,230,145,.55),inset 0 0 0 2px #0b0916}button.tk.hat{background:radial-gradient(circle at 50% 30%,#6a5730,#241a10);box-shadow:0 0 0 3px var(--go),0 0 16px rgba(255,203,82,.45),inset 0 0 0 2px #0b0916}.tk b{position:absolute;right:-14%;bottom:-12%;padding:1px 5px;font-size:clamp(11px,min(4.2cqh,7cqw),20px);line-height:1.1;font-weight:400;color:#c9c5da;background:#0b0916;box-shadow:0 0 0 1px #55516b}.tk.hat b{color:var(--go)}.tk.frei b{color:#8fe39a}button.tk:hover,button.tk:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#taI{display:grid;grid-template-columns:1fr auto;align-content:center;gap:2px 16px;min-height:66px;padding:4px 14px;font-size:20px;line-height:1.15}#taI b{font-weight:400;font-size:25px;color:var(--go)}#taI span{grid-row:2;grid-column:1/-1}#taI span:only-child{grid-row:1;color:var(--dim)}#taI em{font-style:normal;color:var(--dim)}@media(max-width:620px){#talente .inv{padding:10px}#taK h2{font-size:26px}#taK p{font-size:18px}#taP{font-size:22px;min-width:32px}#taS{gap:6px}#taI{grid-template-columns:1fr;min-height:130px}#taI span{grid-row:auto}}@media(max-height:470px){#talente .inv{padding:6px 12px;gap:5px}#taK h2{font-size:24px}#taP{font-size:22px}#taZu{min-height:32px}#taS h3{font-size:20px;padding-top:4px}#taI{min-height:50px;padding:3px 10px;font-size:16px}#taI b{font-size:18px}}
 #admin .inv{width:min(440px,94vw);background:rgba(14,12,32,.72)}#admin b{color:var(--go)}#admin p{font-size:22px}#admin label{font-size:19px}#adI{min-height:27px;color:var(--go)!important}#adS{display:flex;gap:8px}#admin .inv{gap:7px;padding:12px 18px}#admin h2{margin:0}#admin .inv>.b{min-height:44px;padding-top:7px;padding-bottom:7px}#adZ{display:flex;gap:8px}#adZ #adG{flex:1;min-width:0}#adZ .b{flex:none;padding:8px 14px}#adW{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#adW .b{padding:8px 4px;font-size:19px;min-height:44px}#adW .b:first-child{grid-column:span 2}#adW .b.an,#adF.an{background:var(--go);color:var(--goi);font-weight:700}#adS .b{flex:1;padding:8px 6px;font-size:20px}#adG{width:100%;min-height:52px;padding:8px 14px;font:inherit;font-size:28px;color:var(--ink);background:rgba(10,8,26,.8);border:0;box-shadow:inset 0 0 0 2px rgba(255,243,220,.35);user-select:text;-webkit-user-select:text}#adG:focus{outline:0;box-shadow:inset 0 0 0 3px var(--go)}#adG::placeholder{color:var(--dim);opacity:.7}#adOk:not(:disabled){background:var(--go);color:var(--goi);font-weight:700}
 .inv .b{background:rgba(33,29,58,.55);color:var(--ink);text-align:center}.inv .b:focus,.inv .b:hover{background:rgba(255,203,82,.85);color:var(--goi)}
 #fischer{gap:10px}#fischer .panel{width:min(560px,94vw);gap:9px;padding:16px 20px}#fiL{display:flex;flex-direction:column;gap:7px;max-height:min(58vh,calc(100vh - 330px));overflow:auto;padding:4px;touch-action:pan-y}.fiu{color:var(--go)!important;margin-top:4px!important}.fiz{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;padding:3px 12px 3px 8px;width:100%;white-space:normal}.fiz canvas{width:44px;height:44px}.fiz span{min-width:0}.fiz b{display:block;font-weight:400;font-size:23px;line-height:1.05}.fiz small,.b.fiz small{display:block;float:none;font-size:18px;color:var(--dim)}.fiz em{font-style:normal;font-size:23px;white-space:nowrap}.fiz.null{opacity:.55}.b.fiz:focus small,.b.fiz:hover:not(:disabled) small{color:inherit}#fiV:disabled{opacity:.5}
@@ -192,7 +192,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--go)}
 
 <div class="screen" id="talente">
   <div class="inv"><div id="taK"><h2>Talents</h2><p>Skill points <b id="taP">0</b></p><button class="b first" id="taZu">Close <span class="kb">(H)</span></button></div>
-    <div id="taS"><section><h3>Legal</h3><div class="tb2" id="taL"></div></section><section><h3>Illegal</h3><div class="tb2" id="taR"></div></section></div>
+    <div id="taS"><section><h3>Legal</h3><div class="tb2" id="taL"></div></section><section class="mitte"><div id="taE" title="Your level">0</div><h3>General</h3><div class="tb2" id="taM"></div></section><section><h3>Illegal</h3><div class="tb2" id="taR"></div></section></div>
     <div id="taI" role="status"></div></div>
 </div>
 
@@ -5382,9 +5382,9 @@ function buildCity(){
   act(a,cat.x,cat.y,24,'Pet Mochi',()=>{cat.lieb=T+4;sfx('meow');toast('Mochi purrs.')});
   // Müllhaufen: aufheben mit E. S.bot merkt sich, welche schon weg sind (nach dem Schlafen liegt neuer Müll)
   BOTTLES.forEach(([x,y],i)=>{const k=MUELL[i%8],p=prop(a,'muell',x,y,{t:k,i});
-    act(a,x,y,MUELL_R,'Pick up '+ITEMS[k][0].toLowerCase(),()=>muellNehmen(i,k),()=>!S.bot[i]);p.act=a.acts[a.acts.length-1]});
+    act(a,x,y,26,'Pick up '+ITEMS[k][0].toLowerCase(),()=>muellNehmen(i,k),()=>!S.bot[i]);p.act=a.acts[a.acts.length-1];Object.defineProperty(p.act,'r',{get:muellR})});
   // Schrotthändler am Anfang der Straße: nur hier gibt es Geld für Müll
-  prop(a,'schrott',52,240);wall(a,2,192,100,54);wall(a,2,250,26,34);act(a,58,258,40,()=>{const w=muellWert();return w?`Sell trash (+${euro(w)})`:'Sell trash'},verkaufen);
+  prop(a,'schrott',52,240);wall(a,2,192,100,54);wall(a,2,250,26,34);act(a,58,258,40,()=>{const w=muellErloes();return w?`Sell trash (+${euro(w)})`:'Sell trash'},verkaufen);
   for(const [x,c]of TONNEN){prop(a,'tonne',x,214,{c});wall(a,x-9,196,18,18)}
   a.lights.push({x:52,y:246,z:66,r:150,a:1,c:'warm',on:()=>true},{x:138,y:226,z:60,r:90,a:.6,c:'warm',on:nightOn});
   ausrichten(a);
@@ -6671,12 +6671,12 @@ function schrottDing(G,S,p,z){const {x,y}=p,K=(x0,y0,z0,x1,y1,z1,m,t)=>S.add(kis
 
 /* Aufgehobener Müll kommt nach und nach zurück: alle MUELL_NEU Sekunden ein Stück an seinem alten Platz.
    Obergrenze ist die Startmenge (BOTTLES), mehr liegt nie herum. Beim Laden eines Spielstands liegt wieder alles da (readSave). */
-const MUELL_R=26; // so nah muss man dran sein, mit E und beim Auto pickup gleich
-function muellNehmen(i,k){if(!platzFuer(k)){sfx('no');return toast('Your inventory is full. Sell something at the scrap dealer.')}S.bot[i]=1;give(k);sfx('coin');holen('+1 '+ITEMS[k][0]+xpGeben(XP_MUELL+(hatTal('muell2')?TAL_MUELLXP:0)));aufstiegZeigen();save();ui()}
+const muellR=()=>26*(hatTal('muell3')?1.5:1); // so nah muss man dran sein, mit E und beim Auto pickup gleich (Long arms: +50 %)
+function muellNehmen(i,k){if(!platzFuer(k)){sfx('no');return toast('Your inventory is full. Sell something at the scrap dealer.')}S.bot[i]=1;give(k);const zwei=hatTal('muell4')&&Math.random()<.5&&platzFuer(k);if(zwei)give(k);sfx('coin');holen('+'+(zwei?2:1)+' '+ITEMS[k][0]+xpGeben(XP_MUELL+(hatTal('muell2')?TAL_MUELLXP:0)));aufstiegZeigen(zaehlen('muell'));save();ui()}
 /* Talent Auto pickup: bei vollem Inventar bleibt der Müll liegen, die Meldung dazu kommt dann wie bisher erst mit E */
-function muellVonSelbst(){if(!hatTal('muell1')||scene.id!=='stadt'||FLUG.an&&P.z>30)return;for(const {p}of W3.muell)if(!S.bot[p.i]&&Math.hypot(P.x-p.x,(P.y-p.y)*1.15)<MUELL_R&&platzFuer(p.t))muellNehmen(p.i,p.t)}
+function muellVonSelbst(){if(!hatTal('muell1')||scene.id!=='stadt'||FLUG.an&&P.z>30)return;for(const {p}of W3.muell)if(!S.bot[p.i]&&Math.hypot(P.x-p.x,(P.y-p.y)*1.15)<muellR()&&platzFuer(p.t))muellNehmen(p.i,p.t)}
 const MUELL_NEU=10;let muellUhr=0;
-function muellNachschub(dt){const weg=Object.keys(S.bot);if(!weg.length){muellUhr=0;return}if((muellUhr+=dt)<MUELL_NEU)return;
+function muellNachschub(dt){const weg=Object.keys(S.bot);if(!weg.length){muellUhr=0;return}if((muellUhr+=dt)<MUELL_NEU/(hatTal('muell5')?1.5:1))return;
   let k,kd=1e9;for(const i of weg){const [x,y]=BOTTLES[i],d=Math.hypot(x-P.x,y-P.y);if(d>60&&d<kd){kd=d;k=i}}  // das nächste freie Stück, aber nicht direkt vor den Füßen
   if(k!==undefined){muellUhr=0;delete S.bot[k]}}
 /* ---------- Fabians 3D-Figur ----------
@@ -7277,19 +7277,64 @@ function lebenDing(G,S,p,z){const {x,y}=p,K=(x0,y0,z0,x1,y1,z1,m,t)=>S.add(kiste
 const HSZ0=new T3.Vector3(0,1,0);
 /* ---------- Angeln ----------
    Ruten kauft man bei Piet am Teich. Mit einer Rute lässt sich am Teich, am Kai und auf dem Steg angeln: E wirft aus, beißt etwas an, holt E den Fisch ein.
-   FISCHE: chance in Prozent (zusammen 100), wert in Euro. Eine bessere Rute ändert die Chancen nicht, es beißt nur schneller und man hat mehr Zeit. */
+   FISCHE: chance = Gewicht je Gewässer (zusammen 100), wert in Euro. Eine bessere Rute ändert die Chancen nicht, es beißt nur schneller und man hat mehr Zeit. */
 const RUTEN={bambus:{n:'Bamboo rod',c:25,warten:[4,10],zeit:1.5,t:'Simple and reliable'},glas:{n:'Fiberglass rod',c:150,warten:[3,7],zeit:1.9,t:'Fish bite faster'},carbon:{n:'Carbon rod',c:600,warten:[1.8,4.5],zeit:2.5,t:'Fastest bites, more time to react'}};
-const FISCHE={rotauge:{n:'Roach',chance:70,wert:10,gr:.62,f:['#5f6f78','#c9d2d4','#c8573a']},barsch:{n:'Perch',chance:15,wert:25,gr:.78,f:['#4c6a34','#c4bf78','#d8622e'],streifen:1},hecht:{n:'Pike',chance:10,wert:40,gr:1.25,schlank:.62,f:['#3f5a34','#b9bf86','#8a6a3a']},stoer:{n:'Sturgeon',chance:4,wert:150,gr:1.6,schlank:.6,f:['#4a4e58','#b8b6b0','#5a5e68']},koi:{n:'Golden koi',chance:1,wert:750,gr:1,f:['#e8861e','#ffd45a','#fff0c4']}};
+/* wo: 1 = Teich, 2 = Hafen (Meer). chance = Gewicht, nur innerhalb des Gewässers verglichen (pro Gewässer zusammen 100).
+   Die Preisstufen haben Fabians Quoten: 70 % zu 10 €, 15 % zu 25 €, 10 % zu 40 €, die restlichen 5 % sind selten. Der Schneehai kommt nur bei Schnee (fischZiehen). */
+const FISCHE={
+ rotauge:{wo:1,n:'Roach',chance:35,wert:10,gr:.62,f:['#5f6f78','#c9d2d4','#c8573a']},
+ brasse:{wo:1,n:'Bream',chance:20,wert:10,gr:.7,f:['#8a8f7a','#d8d2a8','#6a6a5a']},
+ rotfeder:{wo:1,n:'Rudd',chance:15,wert:10,gr:.6,f:['#7a7a5a','#e8d6a0','#d05a3a']},
+ barsch:{wo:1,n:'Perch',chance:8,wert:25,gr:.78,f:['#4c6a34','#c4bf78','#d8622e'],streifen:1},
+ schleie:{wo:1,n:'Tench',chance:7,wert:25,gr:.8,f:['#4a5a36','#b5a85a','#6a5a2a']},
+ hecht:{wo:1,n:'Pike',chance:6,wert:40,gr:1.25,schlank:.62,f:['#3f5a34','#b9bf86','#8a6a3a']},
+ zander:{wo:1,n:'Zander',chance:4,wert:40,gr:1.1,schlank:.66,f:['#6a6e4a','#d6d2a0','#4a4e32'],streifen:1},
+ forelle:{wo:1,n:'Rainbow trout',chance:1.6,wert:55,gr:.85,f:['#6f8f5a','#e9c7c0','#d66a6a']},
+ aal:{wo:1,n:'Eel',chance:1.2,wert:80,gr:1.3,schlank:.45,f:['#2f3a2e','#bfb98a','#2a3326']},
+ wels:{wo:1,n:'Catfish',chance:.9,wert:110,gr:1.5,f:['#4a4a3a','#b9b08a','#3a3a2e']},
+ stoer:{wo:1,n:'Sturgeon',chance:.7,wert:150,gr:1.6,schlank:.6,f:['#4a4e58','#b8b6b0','#5a5e68']},
+ spiegelkarpfen:{wo:1,n:'Mirror carp',chance:.2,wert:300,gr:1.1,f:['#8a6a2c','#e6cf8a','#b4873a']},
+ koi:{wo:1,n:'Golden koi',chance:.4,wert:750,gr:1,f:['#e8861e','#ffd45a','#fff0c4']},
+ sardine:{wo:2,n:'Sardine',chance:25,wert:10,gr:.55,f:['#3f5f86','#d6dfe6','#8a9aa8']},
+ hering:{wo:2,n:'Herring',chance:25,wert:10,gr:.66,f:['#4a6a8a','#dfe6ea','#7f93a3']},
+ makrele:{wo:2,n:'Mackerel',chance:20,wert:10,gr:.75,f:['#2f6f7a','#e2e6d2','#2a4a5a'],streifen:1},
+ scholle:{wo:2,n:'Flounder',chance:8,wert:25,gr:.8,f:['#8a7a5a','#e6dcc0','#6a5a3a']},
+ dorsch:{wo:2,n:'Cod',chance:7,wert:25,gr:1,f:['#7a7a4a','#e0dcc0','#5a5a3a']},
+ wolfsbarsch:{wo:2,n:'Sea bass',chance:6,wert:40,gr:1.1,f:['#5a6e7a','#d8dfe0','#3a4a56']},
+ dorade:{wo:2,n:'Sea bream',chance:4,wert:40,gr:.95,f:['#8a94a0','#e6e8ea','#c8a040']},
+ thunfisch:{wo:2,n:'Tuna',chance:2,wert:200,gr:2,f:['#23385a','#c9d2dc','#e0c040']},
+ schwertfisch:{wo:2,n:'Swordfish',chance:.9,wert:350,gr:2.3,schlank:.7,f:['#3a4e6a','#cdd6e0','#2a3a54']},
+ rochen:{wo:2,form:'rochen',n:'Manta ray',chance:.5,wert:600,gr:2.4,f:['#2a3448','#e8ecf0','#1a2234']},
+ mondfisch:{wo:2,n:'Sunfish',chance:.4,wert:900,gr:2,f:['#8a98a6','#dfe4e8','#6a7886']},
+ marlin:{wo:2,n:'Blue marlin',chance:.1,wert:1500,gr:2.6,schlank:.6,f:['#1f4f9a','#d8e4f2','#163a76']},
+ ruderfisch:{wo:2,n:'Oarfish',chance:.3,wert:1200,gr:2.6,schlank:.4,f:['#c8d0d8','#f0f2f4','#e0403a']},
+ hammerhai:{wo:2,form:'hammer',n:'Hammerhead shark',chance:.4,wert:2500,gr:3,schlank:.8,f:['#5a6a7a','#e4e8ea','#3a4858']},
+ weisserhai:{wo:2,form:'hai',n:'Great white shark',chance:.3,wert:6000,gr:3.6,f:['#6a7480','#f2f4f6','#3e4650']},
+ wal:{wo:2,form:'wal',n:'Whale',chance:.1,wert:20000,gr:5,f:['#2a3a55','#c9d4e2','#1c2840']},
+ schneehai:{wo:0,form:'hai',schnee:1,n:'Snow shark',chance:.1,wert:50000,gr:3.2,f:['#7f96ae','#dfe8f2','#566c84']}};
+/* Zieht einen Fisch für das Gewässer wo. Bei Schnee gibt es vorher 0,1 % auf den Schneehai, Lucky line verdoppelt die seltenen */
+function fischZiehen(wo=1,r=Math.random()){wo=wo===2?2:1;if(S.wetter==='snow'&&Math.random()<.001)return'schneehai';const ks=Object.keys(FISCHE).filter(k=>FISCHE[k].wo===wo),w=k=>FISCHE[k].chance*(hatTal('angel5')&&FISCHE[k].chance<3?2:1);let t=ks.reduce((e,k)=>e+w(k),0)*r;for(const k of ks)if((t-=w(k))<0)return k;return ks[0]}
 const fischWert=()=>Object.keys(FISCHE).reduce((e,k)=>e+(S.items[k]||0)*FISCHE[k].wert,0);
-function fischZiehen(r=Math.random()*100){for(const k in FISCHE)if((r-=FISCHE[k].chance)<0)return k;return'rotauge'}
 const besteRute=()=>{const h=S.schnell[S.hand];return RUTEN[h]&&S.items[h]?h:['carbon','glas','bambus'].find(k=>S.items[k]>0)||null};
 /* Was die Figur zeigt: beim Angeln immer die Rute, sonst die Sache aus dem Schnellzugriff */
 const handArt=()=>ANG.ph?ANG.rute:schnellArt();
 
+/* Haie, Wal und Rochen: eigene Form. Kopf links, Schwanz rechts wie bei den anderen Fischen. */
+function haiBild(g,q){const [a,b,c]=q.f,d=shade(c,-.4),f=q.form;g.rotate(-.12);
+  if(f==='rochen'){form(g,'M-9.4,0 Q-3,-6.6 4.4,-7.6 Q2.4,-3 3.6,0 Q2.4,3 4.4,7.6 Q-3,6.6 -9.4,0Z',a,b,()=>{fuell(g,'M-9.4,0 Q-3,2 3.6,0 L4.4,7.6 Q-3,6.6 -9.4,0Z','rgba(240,244,248,.75)')},.6);zug(g,'M3.6,0 Q7,.6 10,-1.2',d,.5);ov(g,'#fff',-6.6,-1.2,.7,.7);ov(g,'#14101a',-6.7,-1.2,.4,.4);return}
+  const w=f==='wal';
+  if(w){g.translate(-.9,0);g.scale(.86,.86)}
+  form(g,w?'M9.4,-.4 Q11.4,-3.2 12,-6.6 Q11,-2.4 10,0 Q11,2.4 12,6.4 Q11.4,3 9.4,.8Z':'M6.8,0 L10.4,-6 L8.6,0 L10.2,5Z',c,d,null,.5);
+  if(!w)form(g,'M-1,-3.3 L2.2,-8.2 L3.4,-2.9Z',c,d,null,.5);
+  form(g,'M-2.8,2.8 L.6,6.6 L1.8,2.6Z',c,d,null,.5);
+  form(g,w?'M-9.6,1.2 Q-9,-4.8 -1,-4.8 Q5.6,-4.2 9.6,-.2 Q5.6,3.8 -1,4.8 Q-8,4.8 -9.6,1.2Z':'M-9.8,.8 Q-5,-3.8 1,-3.4 Q5.4,-2.8 7.6,0 Q5.4,3 1,3.4 Q-5,3.6 -9.8,.8Z',a,b,()=>{fuell(g,w?'M-9.6,1.6 Q-1,3 9.6,-.2 L9,6 L-9.6,6Z':'M-9.8,1.2 Q-4,2.6 1,2.2 Q5,2 7.6,0 L7,6 L-9.8,6Z','rgba(246,248,250,.8)');for(let i=0;i<3;i++)zug(g,`M${-5.6+i*.9},-1.6 q.5,1.6 0,3.2`,'rgba(20,24,34,.45)',.3);if(w)for(let i=0;i<5;i++)zug(g,`M${-6+i*1.2},2.6 h.9`,'rgba(230,236,244,.5)',.3)},.6);
+  if(f==='hammer')form(g,'M-9.2,-5.6 Q-8.2,-6 -7.4,-3 L-7.4,3.4 Q-8.2,6 -9.2,5.6 Q-10.2,0 -9.2,-5.6Z',a,b,null,.5);
+  ov(g,'#fff',f==='hammer'?-8.6:-7.2,-.7,.7,.7);ov(g,'#14101a',f==='hammer'?-8.7:-7.3,-.7,.4,.4);
+  if(q.schnee){for(const [x,y,r,s]of[[-5.6,-2.6,2.2,.9],[-1.4,-3.3,2.6,1],[3,-2.4,1.8,.8],[1.8,-7.6,1.3,.8]])ov(g,'#fff',x,y,r,s);for(const [x,y]of[[-7,-6],[-2,-6.6],[5,-5],[7,1.5],[-8,4.6],[3,5.4]])ov(g,'rgba(255,255,255,.95)',x,y,.5,.5)}}
 /* ---------- Bilder für Inventar und Laden ---------- */
 {const rute=(c,g2,r)=>g=>{g.rotate(-.72);form(g,'M-9.4,-.95 L9.6,-.38 L9.6,.38 L-9.4,.95Z',c,shade(c,-.3),()=>{for(let i=-3;i<9;i+=2.4)fuell(g,`M${i},-1 h.4 v2 h-.4Z`,g2)},.5);form(g,'M-10,-1.35 L-4.4,-1.15 L-4.4,1.15 L-10,1.35Z','#a87650','#6e4a32',null,.5);form(g,'M-5.6,.7 q2.4,-.5 2.7,1.6 q0,2 -1.9,2 q-2,-.2 -1.8,-2Z',r,'#2a2a32',()=>ov(g,'#f0f0f4',-4.6,2.4,.7,.7),.5);zug(g,'M9.6,0 Q9.8,3.4 8.4,5.8','rgba(230,236,250,.95)',.32);ov(g,'#e04a34',8.3,6.3,.75,.75);ov(g,'#fff',8.3,6.7,.5,.35)};
  STUECK.bambus=rute('#d9b566','#7a5a24','#8a8e98');STUECK.glas=rute('#4a8ad8','#dfeaff','#c9ccd6');STUECK.carbon=rute('#767c90','#ff6a3a','#e0a93a');
- for(const k in FISCHE){const q=FISCHE[k],[a,b,c]=q.f,s=q.schlank||1;STUECK[k]=g=>{g.rotate(-.2);g.scale(1,s<1?.78:1);form(g,'M5,0 L9.4,-4 Q8.2,0 9.4,4Z',c,shade(c,-.45),null,.5);form(g,'M-2.6,-3 Q.6,-6.4 3.4,-2.6Z',c,shade(c,-.45),null,.5);form(g,'M-1.6,2.8 Q-.4,5.4 1.6,2.8Z',c,shade(c,-.45),null,.5);
+ for(const k in FISCHE){const q=FISCHE[k],[a,b,c]=q.f,s=q.schlank||1;STUECK[k]=g=>{if(q.form)return haiBild(g,q);g.rotate(-.2);g.scale(1,s<1?.78:1);form(g,'M5,0 L9.4,-4 Q8.2,0 9.4,4Z',c,shade(c,-.45),null,.5);form(g,'M-2.6,-3 Q.6,-6.4 3.4,-2.6Z',c,shade(c,-.45),null,.5);form(g,'M-1.6,2.8 Q-.4,5.4 1.6,2.8Z',c,shade(c,-.45),null,.5);
    form(g,'M-9,.4 Q-5.4,-4.2 .4,-4 Q4.6,-3 6.4,0 Q4.4,3.2 .4,3.8 Q-5.6,3.8 -9,.4Z',a,b,()=>{fuell(g,'M-9,.6 Q-5,2 .4,1.7 Q4,1.6 6.4,0 L6,5 L-9,5Z','rgba(250,246,232,.7)');if(q.streifen)for(let i=0;i<5;i++)fuell(g,`M${-3.4+i*1.9},-4.4 l.9,0 l-.3,5 l-.5,0Z`,'rgba(20,34,18,.6)');for(let i=0;i<4;i++)for(let j=0;j<2;j++)zug(g,`M${-2.6+i*2},${-1.3+j*1.7} q.8,.7 0,1.4`,'rgba(255,255,255,.4)',.25);zug(g,'M-4.6,-2.6 Q-3.4,0 -4.6,2.6','rgba(30,20,24,.5)',.35);if(k==='koi'){ov(g,'rgba(255,255,255,.75)',1.6,-1.4,1.8,1);ov(g,'rgba(214,64,24,.8)',-2,-2,1.7,1)}},.6);ov(g,'#fff',-6.3,-.9,.85,.85);ov(g,'#14101a',-6.4,-.9,.48,.48)}}}
 
 /* ---------- Fischer: Ruten kaufen, Fische verkaufen ---------- */
@@ -7298,46 +7343,66 @@ function fischerBild(){$('fiM').textContent=`You have ${euro(geld())}. Fish at t
   const zeile=(k,n,t,rechts,tag='div')=>{const b=el(tag,tag==='button'?'b fiz':'fiz'),c=document.createElement('canvas'),d=el('span');d.append(el('b','',n),el('small','',t));b.append(c,d,el('em','',rechts));l.append(b);icon(c,k);return b};
   l.append(el('p','fiu','Fishing rods'));
   for(const k in RUTEN){const q=RUTEN[k],da=S.items[k]>0,b=zeile(k,q.n,q.t,da?'owned':euro(q.c),'button');b.disabled=da||geld()<q.c||!platzFuer(k);b.dataset.k=k;b.addEventListener('click',()=>ruteKaufen(k))}
-  l.append(el('p','fiu','Your catch'));for(const k in FISCHE){const q=FISCHE[k],n=S.items[k]||0;zeile(k,q.n,euro(q.wert)+' each',n?n+' = '+euro(n*q.wert):'0').classList.toggle('null',!n)}
+  l.append(el('p','fiu','Your catch'));const own=Object.keys(FISCHE).filter(k=>S.items[k]>0).sort((a,b)=>FISCHE[a].wert-FISCHE[b].wert);if(!own.length)l.append(el('p','','No fish yet. Catch some at the pond or in the harbor.'));for(const k of own){const q=FISCHE[k],n=S.items[k];zeile(k,q.n,euro(q.wert)+' each',n+' = '+euro(n*q.wert))}
   const w=fischWert(),v=$('fiV');v.disabled=!w;v.textContent=w?`Sell all fish (+${euro(w)})`:'No fish to sell'}
 function ruteKaufen(k){if(state!=='FISCHER'||!ruteGeben(k))return;fischerBild();$('fiZ').focus({preventScroll:true})}
 function fischVerkauf(){const w=fischWert();if(state!=='FISCHER'||!w)return;for(const k in FISCHE)delete S.items[k];ordnen();pay(w);save();ui();fischerBild();$('fiZ').focus({preventScroll:true})}
 
 /* ---------- Ablauf ----------
    ANG.ph: null, wurf (Pose fliegt), warten, biss (jetzt E drücken), fang (Fisch kommt), Laufen oder Springen bricht ab */
-const ANG={ph:null,t:0,rute:null,x:0,y:0,wo:0,fisch:null,such:0,ziel:null};
+const ANG={ph:null,t:0,rute:null,x:0,y:0,wo:0,fisch:null,such:0,ziel:null,auto:false};
 /* Nächstes Wasser vor der Figur: [x, y, Art] der Stelle, an der die Pose landet */
 function angelZiel(){if(scene.id!=='stadt'||!P.onGround||P.z>2||FLUG.an)return null;let b=null,bw=1e9;const a=P.ang===undefined?0:P.ang;
   for(let i=0;i<20;i++){const w=a+i/20*Math.PI*2,c=Math.cos(w),s=Math.sin(w);for(let d=12;d<=44;d+=8){if(!wasserBei(P.x+c*d,P.y+s*d))continue;for(const e of[62,46,32,22]){const x=P.x+c*(d+e),y=P.y+s*(d+e),o=wasserBei(x,y);if(!o)continue;const g=Math.abs(wink(w-a))*30+d+(62-e)*.5;if(g<bw){bw=g;b=[x,y,o]}break}break}}
   return b}
 function auswerfen(){const z=angelZiel(),r=besteRute();if(!z)return;if(!r){sfx('no');return toast('You need a fishing rod. Piet sells them at the pond in City Park.')}
-  Object.assign(ANG,{ph:'wurf',t:0,rute:r,x:z[0],y:z[1],wo:z[2],fisch:null,zurueck:0});P.vz=0;sfx('wurf')}
-const bissZeit=()=>{const [a,b]=RUTEN[ANG.rute].warten;ANG.koeder=besterKoeder();return(a+Math.random()*(b-a))*(ANG.koeder?WAREN[ANG.koeder].warten:1)};
-function einholen(){if(ANG.ph==='biss'){const k=fischZiehen();ANG.ph='fang';ANG.t=0;ANG.fisch=k;sfx('platsch');return}angelEnde()}
-function angelEnde(){ANG.ph=null;ANG.fisch=null}
-function fangFertig(){const k=ANG.fisch,q=FISCHE[k];angelEnde();const xp=xpGeben(XP_FISCH),da=platzFuer(k);if(da)give(k);
-  const z=hatTal('angel1')&&Math.random()<TAL_DOPPELT?fischZiehen():null,zd=z&&platzFuer(z);if(zd)give(z); // Talent Double catch: zweiter Fisch mit den normalen Chancen
-  const selten=da&&q.chance<5||zd&&FISCHE[z].chance<5,text=[];if(da)text.push('+1 '+q.n+', worth '+euro(q.wert)+xp);if(zd)text.push('Double catch: +1 '+FISCHE[z].n+', worth '+euro(FISCHE[z].wert));
-  sfx(selten?'done':da||zd?'coin':'no');if(text.length)holen((selten?'Rare catch! ':'')+text.join(' · '));
-  aufstiegZeigen(!da?'A '+q.n.toLowerCase()+'! But your inventory is full, so you let it go.'+xp+' ':z&&!zd?'Double catch! But your inventory is full, so the second fish got away. ':'');save();ui()}
+  Object.assign(ANG,{ph:'wurf',t:0,rute:r,x:z[0],y:z[1],wo:z[2],fisch:null,zurueck:0,auto:hatTal('angel7')});P.vz=0;sfx('wurf');if(ANG.auto)toast('Auto fishing: keep fishing until you move or press E while waiting.')}
+const bissZeit=()=>{const [a,b]=RUTEN[ANG.rute].warten;ANG.koeder=besterKoeder();return(a+Math.random()*(b-a))*(ANG.koeder?WAREN[ANG.koeder].warten:1)*(hatTal('angel3')?TAL_QUICK:1)};
+function einholen(){if(ANG.ph==='biss'){const k=fischZiehen(ANG.wo);ANG.ph='fang';ANG.t=0;ANG.fisch=k;sfx('platsch');return}angelEnde()}
+function angelEnde(){ANG.ph=null;ANG.fisch=null;ANG.auto=false}
+function fangFertig(){const k=ANG.fisch,q=FISCHE[k],auto=ANG.auto;angelEnde();const xp=xpGeben(auto?XP_AUTO:XP_FISCH,auto),da=platzFuer(k);if(da)give(k);
+  // Talente: zweiter Fisch (Double catch), dritter Fisch (Triple catch), beide mit den normalen Chancen des Gewässers
+  const z=hatTal('angel1')&&Math.random()<TAL_DOPPELT?fischZiehen(ANG.wo):null,zd=z&&platzFuer(z);if(zd)give(z);
+  const d=z&&hatTal('angel2')&&Math.random()<TAL_DREIFACH?fischZiehen(ANG.wo):null,dd=d&&platzFuer(d);if(dd)give(d);
+  const selten=x=>FISCHE[x].chance<3,text=[];if(da)text.push('+1 '+q.n+', worth '+euro(q.wert)+xp);if(zd)text.push('Double catch: +1 '+FISCHE[z].n+', worth '+euro(FISCHE[z].wert));if(dd)text.push('Triple catch: +1 '+FISCHE[d].n+', worth '+euro(FISCHE[d].wert));
+  const rar=da&&selten(k)||zd&&selten(z)||dd&&selten(d);sfx(rar?'done':da||zd?'coin':'no');if(text.length)holen((rar?'Rare catch! ':'')+text.join(' · '));
+  const truhe=zaehlen('angeln');
+  aufstiegZeigen(truhe+(!da?'A '+q.n.toLowerCase()+'! But your inventory is full, so you let it go.'+xp+' ':z&&!zd?'Double catch! But your inventory is full, so the second fish got away. ':''));save();ui();
+  // Auto fishing: gleich wieder auswerfen, solange Platz und Rute da sind
+  if(auto&&da&&S.items[ANG.rute]>0)Object.assign(ANG,{ph:'wurf',t:0,fisch:null,auto:true,zurueck:0})}
 function angelTick(dt){
   if(!ANG.ph){if(!near&&!fading&&!P.moving){if((ANG.such-=dt)<=0){ANG.such=.15;ANG.ziel=angelZiel()}if(ANG.ziel)near={x:P.x,y:P.y,label:'Fish',fn:auswerfen}}else ANG.ziel=null;return}
   if(P.moving||!P.onGround||scene.id!=='stadt'||fading||FLUG.an||!(S.items[ANG.rute]>0)){if(ANG.ph==='fang')fangFertig();else angelEnde();return}
   ANG.t+=dt;P.ang+=wink(Math.atan2(ANG.y-P.y,ANG.x-P.x)-P.ang)*Math.min(1,dt*10);P.dir=face4(Math.cos(P.ang),Math.sin(P.ang));near=null;
   if(ANG.ph==='wurf'&&ANG.t>.85){ANG.ph='warten';ANG.t=0;ANG.bis=bissZeit();sfx('platsch')}
   else if(ANG.ph==='warten'){if(ANG.t>ANG.bis){if(ANG.koeder){give(ANG.koeder,-1);ordnen();ui()}ANG.ph='biss';ANG.t=0;sfx('biss')}}
-  else if(ANG.ph==='biss'){if(ANG.t>RUTEN[ANG.rute].zeit+(ANG.koeder?WAREN[ANG.koeder].zeit:0)){ANG.ph='warten';ANG.t=0;ANG.bis=bissZeit();toast('Too late, it got away. The line is still in the water.')}}
+  else if(ANG.ph==='biss'){if(ANG.auto&&ANG.t>.3){einholen();return}if(ANG.t>RUTEN[ANG.rute].zeit+(ANG.koeder?WAREN[ANG.koeder].zeit:0)){ANG.ph='warten';ANG.t=0;ANG.bis=bissZeit();toast('Too late, it got away. The line is still in the water.')}}
   else if(ANG.ph==='fang'&&ANG.t>1){fangFertig();return}
-  if(ANG.ph==='warten')near={x:P.x,y:P.y,label:'Pull the line in',fn:einholen};if(ANG.ph==='biss')near={x:P.x,y:P.y,label:'A bite! Reel it in!',fn:einholen}}
+  if(ANG.ph==='warten')near={x:P.x,y:P.y,label:ANG.auto?'Stop fishing':'Pull the line in',fn:einholen};if(ANG.ph==='biss')near={x:P.x,y:P.y,label:'A bite! Reel it in!',fn:einholen}}
 
 /* ---------- 3D: Rute und Fisch in der Hand, Schnur, Pose ---------- */
 const SACHE3={};
-function fischNetz(k){const q=FISCHE[k],T=[];MOD.fisch.scene.traverse(o=>{if(o.isMesh)T.push(netzGeo(o))});const g=T.length>1?TX.mergeGeometries(T):T[0];g.computeBoundingBox();const b=g.boundingBox,c=b.getCenter(new T3.Vector3()),l=b.max.z-b.min.z,h=b.max.y-b.min.y,f=17*q.gr/l,P3=g.attributes.position,F3=new Float32Array(P3.count*3),A=q.f.map(x=>new T3.Color(x)),u=new T3.Color();
+/* Haie, Wal, Rochen: aus Kugeln und Flossen zusammengesetzt. Länge 1, Kopf bei +z. Der Schneehai trägt Schneehaufen. */
+function haiNetz(k){const q=FISCHE[k],f=q.form,[ca,cb,cc]=q.f.map(x=>new T3.Color(x)),P=[],fat=f==='wal'?1.6:1,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const teil=(geo,sx,sy,sz,x,y,z,o={},paint)=>{geo.scale(sx,sy,sz);geo.rotateX(o.rx||0);geo.rotateY(o.ry||0);geo.rotateZ(o.rz||0);geo.translate(x,y,z);const p=geo.attributes.position,c=new Float32Array(p.count*3),u=new T3.Color();for(let i=0;i<p.count;i++){paint(u,p.getX(i),p.getY(i),p.getZ(i));c[i*3]=u.r;c[i*3+1]=u.g;c[i*3+2]=u.b}geo.setAttribute('color',new T3.BufferAttribute(c,3));P.push(geo)};
+  const ball=()=>new T3.SphereGeometry(1,14,10),kegel=(r,h)=>{const g=new T3.ConeGeometry(r,h,8,1);g.translate(0,h/2,0);return g},dunkel=(u)=>u.copy(cc),weiss=(u)=>u.set('#ffffff');
+  if(f==='rochen'){teil(ball(),.6,.05,.34,0,0,.1,{},(u,x,y)=>y>0?u.copy(ca):u.copy(cb));teil(kegel(.025,.6),1,1,1,0,0,-.18,{rx:-Math.PI/2},dunkel)}
+  else{const bh=.14*fat;
+    teil(ball(),.13*fat,bh,.5,0,0,0,{},(u,x,y,z)=>{if(z<-.38)u.copy(cc);else u.copy(cb).lerp(ca,cl(y/bh*1.3+.35,0,1))});
+    if(f!=='wal')teil(kegel(.07,.22),.22,1,2.6,0,bh*.85,.04,{rx:-.4},dunkel);
+    teil(kegel(.05,.3),.22,1,2.4,0,.02,-.44,{rx:-.6},dunkel);teil(kegel(.04,.22),.22,1,2.4,0,-.02,-.44,{rx:Math.PI+.5},dunkel);
+    if(f==='wal'){for(const s of[-1,1])teil(kegel(.06,.3),.22,1,2.2,s*.04,.0,-.44,{rz:-s*Math.PI/2,ry:s*.5},dunkel)}
+    for(const s of[-1,1])teil(kegel(.05,.22),.22,1,2.4,s*.09*fat,-.05,.18,{rz:-s*2.2,rx:.5},dunkel);
+    if(f==='hammer')teil(ball(),.3,.035,.06,0,.0,.44,{},(u)=>u.copy(ca));
+    if(q.schnee){for(const z of[-.32,-.14,.06,.24])teil(ball(),.1,.04,.12,0,bh*Math.sqrt(1-(z/.5)**2)*.82,z,{},weiss);
+      teil(ball(),.05,.04,.065,0,.295,-.06,{},weiss);teil(ball(),.07,.03,.08,0,.12,.34,{},weiss)}}
+  const g=TX.mergeGeometries(P),s=17*Math.min(q.gr,2.4);g.scale(s*(q.schlank||1),s*(q.schlank||1),s);return new T3.Mesh(g,M.fischM||(M.fischM=std({vertexColors:true,color:0xb4b4b4,roughness:.45,metalness:0,envMapIntensity:.6})))}
+function fischNetz(k){if(FISCHE[k].form)return haiNetz(k);const q=FISCHE[k],T=[];MOD.fisch.scene.traverse(o=>{if(o.isMesh)T.push(netzGeo(o))});const g=T.length>1?TX.mergeGeometries(T):T[0];g.computeBoundingBox();const b=g.boundingBox,c=b.getCenter(new T3.Vector3()),l=b.max.z-b.min.z,h=b.max.y-b.min.y,f=17*Math.min(q.gr,2.4)/l,P3=g.attributes.position,F3=new Float32Array(P3.count*3),A=q.f.map(x=>new T3.Color(x)),u=new T3.Color();
   for(let i=0;i<P3.count;i++){const y=(P3.getY(i)-b.min.y)/h,z=(P3.getZ(i)-b.min.z)/l,x=Math.abs(P3.getX(i)-c.x)/(b.max.x-b.min.x);u.copy(A[1]).lerp(A[0],clamp((y-.38)*3.4,0,1));if(x<.05&&(y>.84||y<.16)||z<.17)u.copy(A[2]);if(q.streifen&&Math.sin(z*34)>.35&&y>.4)u.multiplyScalar(.45);if(k==='koi'&&Math.sin(z*17+x*9)>.4&&y>.5)u.lerp(_c1.set('#fff6e8'),.85);F3.set([u.r,u.g,u.b],i*3)}
   g.setAttribute('color',new T3.BufferAttribute(F3,3));g.translate(-c.x,-c.y,-c.z);g.scale(f*(q.schlank||1),f*(q.schlank||1),f);return new T3.Mesh(g,M.fischM||(M.fischM=std({vertexColors:true,color:0xb4b4b4,roughness:.45,metalness:0,envMapIntensity:.6})))}
 function sache3(k){if(SACHE3[k])return SACHE3[k];const g=new T3.Group();
   if(WAREN[k])g.add(wareHand(k));
-  else if(FISCHE[k]){const f=fischNetz(k);f.rotation.set(-1.15,0,0);f.position.set(0,-5*FISCHE[k].gr,1.5);g.add(f)}
+  else if(FISCHE[k]){const f=fischNetz(k);f.rotation.set(-1.15,0,0);f.position.set(0,-5*Math.min(FISCHE[k].gr,2.4),1.5);g.add(f)}
   else{const S1=Stapel(),c={bambus:'#c9a04e',glas:'#3a78c8',carbon:'#24262e'}[k],L=74,m=farbM(c);S1.add(walze(0,0,-9,0,1,1.05,8),farbM('#4a3428'));S1.add(walze(0,0,0,L*.45,.72,.5,7),m);S1.add(walze(0,0,L*.45,L,.5,.16,6),k==='bambus'?m:farbM(k==='glas'?'#dfeaff':'#ff6a3a'));if(k==='bambus')for(let i=0;i<6;i++)S1.add(walze(0,0,6+i*9,7+i*9,.85-i*.07,.85-i*.07,7),farbM('#8a6a2c'));
     S1.add(walze(0,0,-1.6,1.6,2.1,2.1,14).rotateZ(Math.PI/2).translate(0,3,2.4),M.metallH);S1.add(kiste(2,2,2.4,3.4,2.7,5.4),M.metall);for(const h of[.4,.62,.82,.99])S1.add(new T3.TorusGeometry(.8,.16,5,10).rotateX(Math.PI/2).translate(0,L*h,.9),M.metallH);
     const r=new T3.Group();S1.fertig(r);g.add(r);g.stab=r;const s=g.spitze=new T3.Object3D();s.position.set(0,L*.99,.9);r.add(s)}
@@ -7564,33 +7629,92 @@ function threadsDing(G,S,p){const {x,y,w,d}=p,B=(m,...q)=>S.add(vKiste(p,...q),m
    Jeder Aufstieg gibt 1 Skillpunkt. Gespeichert wird nur S.tal (was gelernt ist), freie Punkte ergeben sich aus dem Level, deshalb zählen schon erreichte Level mit.
    TAL: s = Seite (l legal, r illegal), x/y = Platz im Baum (siehe TPLATZ), nach = Skill, der vorher gelernt sein muss. Plätze ohne Eintrag bleiben leer. */
 const TAL={
+  // Mitte (General)
+  xpplus:{s:'m',x:0,y:0,bild:'xp',n:'Fast learner',t:'+50% XP from everything you do. Auto fishing is not affected.'},
+  rucksack:{s:'m',x:1,y:0,kosten:5,bild:'rucksack',n:'Bigger backpack',t:'Doubles your inventory to 60 slots.'},
+  laufen:{s:'m',x:2,y:0,bild:'schuh',n:'Fast legs',t:'You walk and run 25% faster.'},
+  // Legal: Angeln (linke Spalte)
   angel1:{s:'l',x:0,y:0,bild:'angel',n:'Double catch',t:'Every fish you catch has a 50% chance to bring a second, random fish. Works with every rod.'},
+  angel2:{s:'l',x:.5,y:1,bild:'dreifach',nach:'angel1',n:'Triple catch',t:'When Double catch gives you a second fish, there is a 50% chance for a third one.'},
+  angel3:{s:'l',x:0,y:2,bild:'blitz',nach:'angel2',n:'Quick bite',t:'Fish bite 30% sooner.'},
+  angel4:{s:'l',x:.5,y:3,bild:'truhe',nach:'angel3',n:"Angler's chest",t:"Every 100th fish you catch also brings an Angler's chest with cash and fish inside. Open it in your inventory."},
+  angel5:{s:'l',x:0,y:4,bild:'glueck',nach:'angel4',n:'Lucky line',t:'Rare fish, sharks and whales are twice as likely to bite.'},
+  angel6:{s:'l',x:.5,y:5,bild:'kiste',nach:'angel5',n:'Leviathan crate',t:'Every 1,000th fish you catch also brings a Leviathan crate with a big cash reward and a rare fish.'},
+  angel7:{s:'l',x:0,y:6,bild:'auto',nach:'angel6',n:'Auto fishing',t:'Press E once and you keep fishing until you move, jump or press E while waiting. Every fish only gives 0.5 XP, no bonus counts.'},
+  // Legal: Müll
   muell1:{s:'l',x:1,y:0,bild:'muell',n:'Auto pickup',t:'You pick up trash just by walking past it, without pressing E.'},
-  muell2:{s:'l',x:1,y:1,bild:'muellxp',nach:'muell1',n:'Trash bonus',t:'+1 bonus XP for every piece of trash you pick up.'}};
-const TAL_DOPPELT=.5,TAL_MUELLXP=1;
-const TPLATZ=[[0,1,2],[0,1,2],[-.5,.5,1.5,2.5],[0,1,2]]; // x-Plätze je Reihe
-const hatTal=k=>S.tal[k]===1,talPunkte=()=>S.level-Object.keys(S.tal).length;
+  muell2:{s:'l',x:1.5,y:1,bild:'muellxp',nach:'muell1',n:'Trash bonus',t:'+1 bonus XP for every piece of trash you pick up.'},
+  muell3:{s:'l',x:1,y:2,bild:'reichweite',nach:'muell2',n:'Long arms',t:'You can pick up trash from 50% farther away.'},
+  muell4:{s:'l',x:1.5,y:3,bild:'doppelt',nach:'muell3',n:'Double trash',t:'50% chance to get every piece of trash twice.'},
+  muell5:{s:'l',x:1,y:4,bild:'nachschub',nach:'muell4',n:'Fast respawn',t:'Trash comes back 50% faster.'},
+  muell6:{s:'l',x:1.5,y:5,bild:'truheGruen',nach:'muell5',n:'Scrap chest',t:'Every 100th piece of trash you pick up also brings a Scrap chest with cash and trash inside. Open it in your inventory.'},
+  muell7:{s:'l',x:1,y:6,bild:'kisteGruen',nach:'muell6',n:"Junk King's crate",t:"Every 1,000th piece of trash you pick up also brings a Junk King's crate with a big cash reward."},
+  muell8:{s:'l',x:2,y:2,bild:'muenze',nach:'muell2',n:'Haggler',t:'The scrap dealer pays 25% more for your trash.'}};
+const TAL_DOPPELT=.5,TAL_DREIFACH=.5,TAL_MUELLXP=1,TAL_QUICK=.7;
+const TCOL={l:5,m:3,r:5},TREI={l:7,m:5,r:7}; // Spalten und Reihen je Baum (l legal, m Mitte, r illegal)
+const tplatz=(s,y)=>Array.from({length:TCOL[s]-y%2},(_,i)=>i+y%2/2); // x-Plätze je Reihe, jede zweite versetzt
+const kostenVon=k=>TAL[k].kosten||1;
+const hatTal=k=>!!S.tal&&S.tal[k]===1,talPunkte=()=>S.level-Object.keys(S.tal).reduce((e,k)=>e+kostenVon(k),0);
 const talOffen=k=>!TAL[k].nach||hatTal(TAL[k].nach);
 /* Aus dem Spielstand nur gültige Skills übernehmen, nie mehr als Punkte da sind */
-function talPruefen(t,level){const r={};if(t&&typeof t==='object')for(const k in TAL)if(t[k]===1&&(!TAL[k].nach||r[TAL[k].nach])&&Object.keys(r).length<level)r[k]=1;return r}
-function talLernen(k){if(state!=='TALENTE'||hatTal(k))return;if(!talOffen(k)||talPunkte()<1){sfx('no');talText(k);return}S.tal[k]=1;sfx('done');save();talBild();talText(k)}
+function talPruefen(t,level){const r={};let n=0;if(t&&typeof t==='object')for(const k in TAL)if(t[k]===1&&(!TAL[k].nach||r[TAL[k].nach])&&n+kostenVon(k)<=level){r[k]=1;n+=kostenVon(k)}return r}
+function talLernen(k){if(state!=='TALENTE'||hatTal(k))return;if(!talOffen(k)||talPunkte()<kostenVon(k)){sfx('no');talText(k);return}S.tal[k]=1;if(k==='rucksack')ordnen();sfx('done');save();talBild();talText(k)}
+
+/* Truhen und Kisten: kommen als Gegenstand ins Inventar (Angeln und Müll, alle 100 und alle 1000), Öffnen im Inventar */
+const TRUHEN={
+  angeltruhe:{n:"Angler's chest",t:'Open it in your inventory for cash and fish',geld:[200,600],fische:2},
+  leviathan:{n:'Leviathan crate',t:'Open it in your inventory for a big cash reward and a rare fish',geld:[3000,9000],fische:1,selten:1},
+  muelltruhe:{n:'Scrap chest',t:'Open it in your inventory for cash and trash',geld:[100,300],muell:5},
+  muellkiste:{n:"Junk King's crate",t:'Open it in your inventory for a big cash reward',geld:[1500,4000],muell:10}};
+const ZAEHL={angeln:{100:'angeltruhe',1000:'leviathan',skill:{100:'angel4',1000:'angel6'}},muell:{100:'muelltruhe',1000:'muellkiste',skill:{100:'muell6',1000:'muell7'}}};
+/* Zählt einen Fang oder ein Stück Müll und liefert den Text zur Meldung, wenn eine Truhe fällig ist. Ohne Skill zählt es trotzdem mit. */
+function zaehlen(art){const n=S.zaehl[art]=(S.zaehl[art]|0)+1,Z=ZAEHL[art];let t='';for(const m of[100,1000])if(n%m===0&&hatTal(Z.skill[m])){const k=Z[m];if(platzFuer(k)){give(k);t+='Milestone! You got a '+TRUHEN[k].n+'. '}else t+=truheOeffnen(k,true)+' '}return t}
+const wuerfel=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+function truheOeffnen(k,ohneItem){const q=TRUHEN[k];if(!q||!ohneItem&&!(S.items[k]>0))return'';if(!ohneItem){give(k,-1);ordnen()}
+  const g=wuerfel(...q.geld),r=[euro(g)];S.money+=g;
+  for(let i=0;i<(q.fische||0);i++){const f=q.selten?Object.keys(FISCHE).filter(x=>FISCHE[x].chance<3&&x!=='schneehai').sort(()=>Math.random()-.5)[0]:fischZiehen(i%2?2:1);if(platzFuer(f)){give(f);r.push('1 '+FISCHE[f].n)}}
+  for(let i=0;i<(q.muell||0);i++){const m=MUELL[Math.random()*MUELL.length|0];if(platzFuer(m)){give(m);r.push('1 '+MNAME[m])}}
+  sfx('done');save();ui();return(ohneItem?'Your inventory was full, so the '+q.n+' opened by itself: ':q.n+' opened: ')+r.join(', ')+'.'}
+const truheIcon=(a,b,c)=>g=>{form(g,'M-8,0 L8,0 L8,7 Q8,8 7,8 L-7,8 Q-8,8 -8,7Z',b,shade(b,-.5),()=>fuell(g,'M-8,0 h16 v1.4 h-16Z','rgba(0,0,0,.35)'));form(g,'M-8,0 Q-8,-7 0,-7 Q8,-7 8,0Z',a,shade(a,-.5),()=>fuell(g,'M-5,-5.5 Q0,-7.5 5,-5.5 L5,-4 Q0,-6 -5,-4Z','rgba(255,255,255,.35)'));fuell(g,'M-4.6,-6 h1.8 V8 h-1.8Z M2.8,-6 h1.8 V8 h-1.8Z',c);ov(g,c,0,0,1.6,2.1);ov(g,'#2a1608',0,.3,.6,.8)};
+const kisteIcon=(a,b,c)=>g=>{form(g,'M-8,-4 h16 v12 q0,1 -1,1 h-14 q-1,0 -1,-1Z',a,shade(a,-.5),()=>{zug(g,'M-8,-3 L8,8 M8,-3 L-8,8',c,1.3)});form(g,'M-8,-4 L-5,-8 H5 L8,-4Z',b,shade(b,-.5));fuell(g,'M-8,-4 h16 v1.1 h-16Z',c)};
+STUECK.angeltruhe=truheIcon('#a9743a','#7a4e24','#ffcb52');STUECK.muelltruhe=truheIcon('#4f8f63','#2f6244','#d8e8c0');STUECK.leviathan=kisteIcon('#2c4d7a','#4a78b0','#ffcb52');STUECK.muellkiste=kisteIcon('#3d6b44','#5f9a68','#ffcb52');
 
 const TBILD={
   angel:'<path d="M9 52 46 9" stroke="#7a4f24" stroke-width="5"/><path d="M9 52 46 9" stroke="#e0a95a" stroke-width="2.4"/><circle cx="20" cy="42" r="5.5" fill="#c9d3e6" stroke="#2b3048" stroke-width="2"/><circle cx="20" cy="42" r="1.8" fill="#2b3048"/><path d="M46 9Q55 20 49 31" stroke="#f4f7ff" stroke-width="1.6"/><path d="M29 44Q38 30 52 37L60 30Q58 38 60 47L52 42Q39 54 29 44Z" fill="#5fc3e8" stroke="#14304a" stroke-width="2"/><path d="M31 45Q40 51 51 42Q40 44 31 45Z" fill="#dff6ff"/><circle cx="36" cy="41" r="1.7" fill="#14304a"/>',
   muell:'<path d="M16 22H48L45 56Q44.600 59 42 59H22Q19.400 59 19 56Z" fill="#5f9e6c" stroke="#14301f" stroke-width="2.200"/><path d="M38 23H47L44 56Q43.700 58 42 58H36Z" fill="#3b7150"/><path d="M25 29 26.500 52M32 29V52M39 29 37.500 52" stroke="#14301f" stroke-width="2.400"/><path d="M12 16H52V22H12Z" fill="#86c98f" stroke="#14301f" stroke-width="2.200"/><path d="M25 15Q25 8 32 8T39 15" stroke="#14301f" stroke-width="5"/><path d="M25 15Q25 9 32 9T39 15" stroke="#86c98f" stroke-width="2"/>'};
 TBILD.muellxp='<g transform="translate(-3 8) scale(.84)">'+TBILD.muell+'</g><path d="M47 4 51.500 13.500 62 15 54.500 22 56.300 32.500 47 27.500 37.700 32.500 39.500 22 32 15 42.500 13.500Z" fill="#ffcb52" stroke="#4a2c08" stroke-width="2.200"/><path d="M47 12V24M41 18H53" stroke="#4a2c08" stroke-width="3.400"/>';
 
+const FISCH=(x,y,z,a='#5fc3e8',b='#dff6ff')=>`<g transform="translate(${x} ${y}) scale(${z})"><path d="M-13 0Q-3 -14 11 -6L20 -14Q18 -5 20 5L11 -1Q-3 12 -13 0Z" fill="${a}" stroke="#14304a" stroke-width="2.2"/><path d="M-11 1Q-1 8 10 -1Q-1 2 -11 1Z" fill="${b}"/><circle cx="-6" cy="-3" r="1.8" fill="#14304a"/></g>`;
+const TRUHE=(a,b,c)=>`<path d="M9 30Q9 11 32 11T55 30Z" fill="${a}" stroke="#2a1608" stroke-width="2.4"/><path d="M9 30H55V53Q55 56 52 56H12Q9 56 9 53Z" fill="${b}" stroke="#2a1608" stroke-width="2.4"/><path d="M22 12V56M42 12V56" stroke="${c}" stroke-width="4"/><rect x="28" y="26" width="8" height="10" rx="2" fill="${c}" stroke="#2a1608" stroke-width="2"/>`;
+const KISTE=(a,b,c)=>`<path d="M8 20H56V54Q56 57 53 57H11Q8 57 8 54Z" fill="${a}" stroke="#2a1608" stroke-width="2.4"/><path d="M8 20 19 8H45L56 20Z" fill="${b}" stroke="#2a1608" stroke-width="2.4"/><path d="M13 27 51 51M51 27 13 51" stroke="${c}" stroke-width="4"/><path d="M8 20H56" stroke="${c}" stroke-width="3"/>`;
+const STERN=(x,y,z)=>`<path transform="translate(${x} ${y}) scale(${z})" d="M0 -10 3 -3 10 -2 5 3 6.5 10 0 6 -6.5 10 -5 3 -10 -2 -3 -3Z" fill="#ffcb52" stroke="#4a2c08" stroke-width="1.6"/>`;
+const PFEIL=`<path d="M38 40A14 14 0 1 0 50 52" fill="none" stroke="#8fe39a" stroke-width="4"/><path d="M52 42 54 57 40 53Z" fill="#8fe39a" stroke="#14301f" stroke-width="1.5"/>`;
+Object.assign(TBILD,{
+  dreifach:FISCH(22,19,.55)+FISCH(42,31,.55)+FISCH(22,46,.55),
+  blitz:FISCH(26,38,.95)+'<path d="M50 5 35 31H46L40 59 61 26H49Z" fill="#ffcb52" stroke="#4a2c08" stroke-width="2.2"/>',
+  truhe:TRUHE('#a9743a','#7a4e24','#ffcb52'),truheGruen:TRUHE('#4f8f63','#2f6244','#d8e8c0'),
+  glueck:FISCH(28,40,.95)+STERN(50,14,1.2)+STERN(14,14,.7),
+  kiste:KISTE('#2c4d7a','#4a78b0','#ffcb52'),kisteGruen:KISTE('#3d6b44','#5f9a68','#ffcb52'),
+  auto:'<path d="M8 54 32 14" stroke="#7a4f24" stroke-width="5"/><path d="M8 54 32 14" stroke="#e0a95a" stroke-width="2.4"/>'+PFEIL+FISCH(48,22,.5),
+  rucksack:'<path d="M22 15Q22 6 32 6T42 15" fill="none" stroke="#3a2a18" stroke-width="3.5"/><path d="M15 23Q15 13 32 13T49 23V54Q49 59 44 59H20Q15 59 15 54Z" fill="#c8572a" stroke="#3a1608" stroke-width="2.4"/><path d="M20 38H44V53Q44 55 42 55H22Q20 55 20 53Z" fill="#e58a4a" stroke="#3a1608" stroke-width="2"/><path d="M15 24Q32 33 49 24" fill="none" stroke="#3a1608" stroke-width="2"/><rect x="29" y="42" width="6" height="5" fill="#ffcb52" stroke="#3a1608" stroke-width="1.4"/><text x="52" y="22" text-anchor="middle" font-size="17" font-weight="900" font-family="Arial,sans-serif" fill="#ffcb52" stroke="#4a2c08" stroke-width="1.1">x2</text>',
+  xp:'<path d="M32 4 40 22 59 24 45 37 49 56 32 46 15 56 19 37 5 24 24 22Z" fill="#ffcb52" stroke="#4a2c08" stroke-width="2.4"/><text x="32" y="38" text-anchor="middle" font-size="15" font-weight="900" font-family="Arial,sans-serif" fill="#4a2c08">XP</text>',
+  schuh:'<path d="M10 38Q10 29 18 27L25 24Q29 33 40 33 52 33 57 42V49Q57 53 53 53H14Q10 53 10 49Z" fill="#3a78c8" stroke="#10243f" stroke-width="2.4"/><path d="M10 48H57" stroke="#dfeaff" stroke-width="3.5"/><path d="M27 31 30 26M33 33 36 28" stroke="#dfeaff" stroke-width="2.4"/><path d="M3 18H15M1 27H10M5 36H8" stroke="#8fd0ff" stroke-width="3"/>',
+  reichweite:'<circle cx="32" cy="34" r="26" fill="none" stroke="#8fe39a" stroke-width="2.5" stroke-dasharray="6 5"/><g transform="translate(16 14) scale(.5)">'+TBILD.muell+'</g>',
+  doppelt:'<g transform="translate(-5 6) scale(.68)">'+TBILD.muell+'</g><g transform="translate(22 0) scale(.68)">'+TBILD.muell+'</g>',
+  nachschub:'<g transform="translate(13 14) scale(.62)">'+TBILD.muell+'</g>'+PFEIL,
+  muenze:'<circle cx="32" cy="32" r="24" fill="#ffcb52" stroke="#4a2c08" stroke-width="2.6"/><circle cx="32" cy="32" r="17.5" fill="none" stroke="#b8781e" stroke-width="2.2"/><text x="32" y="41" text-anchor="middle" font-size="27" font-weight="900" font-family="Arial,sans-serif" fill="#7a4a10">€</text>'});
+
 /* Baut beide Bäume einmal auf: Linien als SVG, Skills als Knöpfe, leere Plätze als Ringe */
-function talBau(){for(const s of['l','r']){const box=$('ta'+s.toUpperCase()),px=x=>(x+1)*25,py=y=>(y+.5)*100/TPLATZ.length,da=(x,y)=>Object.keys(TAL).find(k=>TAL[k].s===s&&TAL[k].x===x&&TAL[k].y===y);let li='';
+function talBau(){for(const s of['l','m','r']){const box=$('ta'+s.toUpperCase()),TPLATZ=Array.from({length:TREI[s]},(_,y)=>tplatz(s,y)),px=x=>(x+.5)*100/TCOL[s],py=y=>(y+.5)*100/TPLATZ.length,da=(x,y)=>Object.keys(TAL).find(k=>TAL[k].s===s&&TAL[k].x===x&&TAL[k].y===y);let li='';
   TPLATZ.forEach((r,y)=>{for(const x of r)for(const u of TPLATZ[y+1]||[])if(Math.abs(u-x)<=.5){const k=da(u,y+1);li+=`<line x1="${px(x)}" y1="${py(y)}" x2="${px(u)}" y2="${py(y+1)}"${k&&TAL[k].nach===da(x,y)?` data-k="${k}"`:''}/>`}});
   box.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+li+'</svg>';
   TPLATZ.forEach((r,y)=>{for(const x of r){const k=da(x,y),e=el(k?'button':'i','tk');e.style.left=px(x)+'%';e.style.top=py(y)+'%';if(k){e.dataset.k=k;e.innerHTML='<svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+TBILD[TAL[k].bild]+'</svg><b></b>'}box.append(e)}})}}
-function talBild(){if(!$('taL').firstChild)talBau();const n=talPunkte();$('taP').textContent=n;$('taP').parentNode.classList.toggle('da',n>0);
-  for(const e of document.querySelectorAll('#talente [data-k]')){const k=e.dataset.k,h=hatTal(k);e.classList.toggle('hat',h);e.classList.toggle('frei',!h&&talOffen(k)&&n>0);
-    if(e.lastChild){e.lastChild.textContent=(h?1:0)+'/1';e.setAttribute('aria-label',TAL[k].n+', '+(h?'learned':talOffen(k)?'not learned':'locked')+'. '+TAL[k].t)}}}
-function talText(k){const q=TAL[k];$('taI').replaceChildren(...(q?[el('b','',q.n),el('span','',q.t),el('em','',hatTal(k)?'Learned':!talOffen(k)?'Learn '+TAL[q.nach].n+' first':talPunkte()>0?'Click to learn for 1 skill point':'You need 1 skill point. Every level up gives you one.')]:[el('span','','Every level up gives you 1 skill point. Point at a skill to see what it does.')]))}
+function talBild(){if(!$('taL').firstChild)talBau();const n=talPunkte();$('taP').textContent=n;$('taE').textContent=S.level;$('taP').parentNode.classList.toggle('da',n>0);
+  for(const e of document.querySelectorAll('#talente [data-k]')){const k=e.dataset.k,h=hatTal(k);e.classList.toggle('hat',h);e.classList.toggle('frei',!h&&talOffen(k)&&n>=kostenVon(k));
+    if(e.lastChild){e.lastChild.textContent=h?'1/1':kostenVon(k)>1?kostenVon(k)+' pts':'0/1';e.setAttribute('aria-label',TAL[k].n+', '+(h?'learned':talOffen(k)?'not learned':'locked')+'. '+TAL[k].t)}}}
+function talText(k){const q=TAL[k];$('taI').replaceChildren(...(q?[el('b','',q.n),el('span','',q.t),el('em','',hatTal(k)?'Learned':!talOffen(k)?'Learn '+TAL[q.nach].n+' first':talPunkte()>=kostenVon(k)?'Click to learn for '+kostenVon(k)+(kostenVon(k)>1?' skill points':' skill point'):'You need '+kostenVon(k)+(kostenVon(k)>1?' skill points':' skill point')+'. Every level up gives you one.')]:[el('span','','Every level up gives you 1 skill point. Point at a skill to see what it does.')]))}
 function talTasten(on){talBild();talText();const k=e=>{const b=e.target.closest('button.tk');return b&&b.dataset.k};
-  for(const id of['taL','taR']){on(id,'click',e=>{const q=k(e);if(q)talLernen(q)});for(const ev of['pointerover','focusin'])on(id,ev,e=>{const q=k(e);if(q)talText(q)})}}
+  for(const id of['taL','taM','taR']){on(id,'click',e=>{const q=k(e);if(q)talLernen(q)});for(const ev of['pointerover','focusin'])on(id,ev,e=>{const q=k(e);if(q)talText(q)})}}
 /* ---------- Karten: Minimap (oben links, gekippt, dreht sich mit der Kamera) und große Karte auf M ----------
    Beide zeigen denselben Plan. plan(sc) zeichnet ihn einmal je Bereich, mit PRAND Einheiten Rand außen herum, damit die Minimap am Kartenende nicht abreißt. */
 const KF={land:'#2b3b36',weg:'#4a4d5f',strasse:'#7d8296',haus:'#323445',pfad:'#5a655e',wasser:'#3f7ba3',baum:'#35493f',platz:'#5b5e72',holz:'#8b7866',ort:'#ffc857',ich:'#6fe0b0'};
@@ -7666,13 +7790,13 @@ function minimap(){
 /* ---------- Spielstand ---------- */
 /* Level: Start bei 0, Level 1 kostet 100 XP, jedes weitere 50 mehr. S.xp zählt nur innerhalb des laufenden Levels.
    Alte Spielstände ohne xp hatten fest Level 1 und beginnen bei 0 (readSave). */
-const LEVEL_MAX=100,XP_FISCH=2,XP_MUELL=1,xpBedarf=l=>100+50*(l-1);
+const LEVEL_MAX=100,XP_FISCH=2,XP_MUELL=1,XP_AUTO=.5,xpBedarf=l=>100+50*(l-1);
 /* Gibt XP und liefert den Zusatz für die Meldung. Speichern und ui() macht der Aufrufer */
 let lvUp=0;
-function xpGeben(n){if(S.level>=LEVEL_MAX)return'';const vor=S.level;S.xp+=n;while(S.level<LEVEL_MAX&&S.xp>=xpBedarf(S.level+1)){S.xp-=xpBedarf(S.level+1);S.level++}if(S.level>=LEVEL_MAX)S.xp=0;if(S.level!==vor){lvUp=S.level;sfx('done')}return` (+${n} XP)`}
+function xpGeben(n,fest){if(S.level>=LEVEL_MAX)return'';if(!fest&&hatTal('xpplus'))n*=1.5;n=+n.toFixed(2);const vor=S.level;S.xp=+(S.xp+n).toFixed(2);while(S.level<LEVEL_MAX&&S.xp>=xpBedarf(S.level+1)){S.xp-=xpBedarf(S.level+1);S.level++}if(S.level>=LEVEL_MAX)S.xp=0;if(S.level!==vor){lvUp=S.level;sfx('done')}return` (+${n} XP)`}
 /* Aufstieg oben als Meldung, nach der eigenen Meldung des Aufrufers */
 function aufstiegZeigen(vor=''){if(!lvUp)return vor&&toast(vor);toast(vor+'Level up! You reached level '+lvUp+'. Press H to spend your skill point.');lvUp=0}
-const fresh=()=>({v:1,level:0,xp:0,tal:{},money:10,items:{},faecher:[],schnell:[null,null,null,null,null],hand:-1,furn:{},radio:true,bot:{},time:20*60+4,day:1,buff:0,wetter:'clear',wetterAuto:true,wetterRest:200,zentrum:false,loft:false,g:'d',heim:'wohnung',outfit:{...LEER},kleider:[],gratis:true,schuhe:false,konto:false,bank:0,buch:[],lief:[],scene:'stadt',x:236,y:262});
+const fresh=()=>({v:1,level:0,xp:0,tal:{},zaehl:{angeln:0,muell:0},money:10,items:{},faecher:[],schnell:[null,null,null,null,null],hand:-1,furn:{},radio:true,bot:{},time:20*60+4,day:1,buff:0,wetter:'clear',wetterAuto:true,wetterRest:200,zentrum:false,loft:false,g:'d',heim:'wohnung',outfit:{...LEER},kleider:[],gratis:true,schuhe:false,konto:false,bank:0,buch:[],lief:[],scene:'stadt',x:236,y:262});
 let S=fresh(),T=0,scene=null;
 /* Alte Spielstände haben deutsche Buchungs- und Bestelltexte gespeichert */
 const ALT_DE={'Konto eröffnet':'Account opened',Einzahlung:'Deposit',Abhebung:'Withdrawal',Einkauf:'Purchase',Kaffee:'Coffee',Laufschuhe:'Running shoes',Zimmerpflanze:'Houseplant','Bunter Teppich':'Colorful rug',Stehlampe:'Floor lamp'};
@@ -7681,13 +7805,13 @@ const englisch=t=>typeof t!=='string'?t:t.startsWith('Bestellung ')?'Order: '+en
 let SLOT=1;const slotKey=n=>'je_slot'+n;
 /* Spielstand aus der Zeit vor den Plätzen kommt auf Platz 1, mit der damals gewählten Figur */
 function altUebernehmen(){try{const a=localStorage.getItem('je_save');if(a===null)return;if(localStorage.getItem(slotKey(1))===null){const s=JSON.parse(a),l=JSON.parse(localStorage.getItem('je_look')||'null');if(s&&typeof s==='object'){s.g=l&&l.neu3d&&l.g==='f'?'f':'d';localStorage.setItem(slotKey(1),JSON.stringify(s))}}localStorage.removeItem('je_save')}catch(e){}}
-function readSave(n=SLOT){try{const s=JSON.parse(localStorage.getItem(slotKey(n))||'null');if(!s||s.v!==1)return null;const f=fresh();for(const k in f)if(k in s)f[k]=s[k];f.g=f.g==='f'?'f':'d';f.bot={};for(const k in f.items)if(!ITEMS[k]||!(f.items[k]>0))delete f.items[k];if(!('xp'in s)||!(f.level>=0))f.level=0;f.level=Math.min(LEVEL_MAX,f.level|0);f.xp=f.level<LEVEL_MAX&&f.xp>0?Math.min(f.xp|0,xpBedarf(f.level+1)-1):0;f.tal=talPruefen(f.tal,f.level);if(!Object.hasOwn(WETTER,f.wetter))f.wetter='clear';f.wetterAuto=f.wetterAuto!==false;if(!(f.wetterRest>0))f.wetterRest=200;if(!Array.isArray(f.faecher))f.faecher=[];if(Array.isArray(f.buch))f.buch=f.buch.map(b=>[englisch(b[0]),...b.slice(1)]);if(Array.isArray(f.lief))for(const l of f.lief)l.n=englisch(l.n);f.schnell=[0,1,2,3,4].map(i=>Array.isArray(f.schnell)&&ITEMS[f.schnell[i]]?f.schnell[i]:null);if(![0,1,2,3,4].includes(f.hand))f.hand=-1;if(!HEIME[f.heim]||f.heim==='loft'&&!f.loft)f.heim='wohnung';f.kleider=Array.isArray(f.kleider)?[...new Set(f.kleider)].filter(k=>KLEID[k]):[];f.outfit=outfitPruefen(f.outfit);for(const s in f.outfit)if(!f.kleider.includes(f.outfit[s]))f.outfit[s]=null;f.gratis=f.gratis!==false;return f}catch(e){return null}}
+function readSave(n=SLOT){try{const s=JSON.parse(localStorage.getItem(slotKey(n))||'null');if(!s||s.v!==1)return null;const f=fresh();for(const k in f)if(k in s)f[k]=s[k];f.g=f.g==='f'?'f':'d';f.bot={};for(const k in f.items)if(!ITEMS[k]||!(f.items[k]>0))delete f.items[k];if(!('xp'in s)||!(f.level>=0))f.level=0;f.level=Math.min(LEVEL_MAX,f.level|0);f.xp=f.level<LEVEL_MAX&&f.xp>0?Math.min(+(+f.xp).toFixed(2),xpBedarf(f.level+1)-1):0;f.tal=talPruefen(f.tal,f.level);{const z=f.zaehl&&typeof f.zaehl==='object'?f.zaehl:{};f.zaehl={angeln:Math.max(0,z.angeln|0),muell:Math.max(0,z.muell|0)}}if(!Object.hasOwn(WETTER,f.wetter))f.wetter='clear';f.wetterAuto=f.wetterAuto!==false;if(!(f.wetterRest>0))f.wetterRest=200;if(!Array.isArray(f.faecher))f.faecher=[];if(Array.isArray(f.buch))f.buch=f.buch.map(b=>[englisch(b[0]),...b.slice(1)]);if(Array.isArray(f.lief))for(const l of f.lief)l.n=englisch(l.n);f.schnell=[0,1,2,3,4].map(i=>Array.isArray(f.schnell)&&ITEMS[f.schnell[i]]?f.schnell[i]:null);if(![0,1,2,3,4].includes(f.hand))f.hand=-1;if(!HEIME[f.heim]||f.heim==='loft'&&!f.loft)f.heim='wohnung';f.kleider=Array.isArray(f.kleider)?[...new Set(f.kleider)].filter(k=>KLEID[k]):[];f.outfit=outfitPruefen(f.outfit);for(const s in f.outfit)if(!f.kleider.includes(f.outfit[s]))f.outfit[s]=null;f.gratis=f.gratis!==false;return f}catch(e){return null}}
 function save(){if(mode==='menu')return;S.scene=scene.id;{const p=FLUG.an?landePlatz():[P.x,P.y];S.x=Math.round(p[0]);S.y=Math.round(p[1])}try{localStorage.setItem(slotKey(SLOT),JSON.stringify(S))}catch(e){}}
 /* ---------- Inventar ----------
    S.items zählt, wie viel man von jeder Sache hat. S.faecher merkt sich nur, was in welchem Fach liegt ([Art, Anzahl] oder null).
    ordnen() gleicht beides ab, deshalb dürfen alle anderen Stellen weiter einfach S.items ändern und alte Spielstände laden ohne Umbau. */
-const FAECHER=30,STAPEL=99;
-function ordnen(){const f=S.faecher;f.length=FAECHER;const da={};
+let FAECHER=30;const STAPEL=99; // 60 mit dem Talent Bigger backpack (ordnen stellt es ein)
+function ordnen(){const fa=hatTal('rucksack')?60:30;if(fa!==FAECHER){FAECHER=fa;for(const b of[$('schnell'),$('bags')])[...b.children].forEach((e,n)=>e.i=FAECHER+n)}const f=S.faecher;f.length=FAECHER;const da={};
   for(let i=0;i<FAECHER;i++){const q=f[i];if(!q||!ITEMS[q[0]]||!(q[1]>0)){f[i]=null;continue}q[1]=Math.min(STAPEL,q[1]|0);da[q[0]]=(da[q[0]]||0)+q[1]}
   for(const k of Object.keys(ITEMS)){let d=(S.items[k]||0)-(da[k]||0);
     for(let i=FAECHER-1;i>=0&&d<0;i--)if(f[i]&&f[i][0]===k){const n=Math.min(-d,f[i][1]);d+=n;if(!(f[i][1]-=n))f[i]=null}
@@ -7704,7 +7828,7 @@ function sortieren(){S.faecher=[];ordnen()}
    In der Inventaransicht haben die fünf Plätze die Nummern ab FAECHER. */
 const schnellTaste=e=>{const m=/^(?:Digit|Numpad)([1-5])$/.exec(e.code);return m&&!e.ctrlKey&&!e.altKey&&!e.metaKey?m[1]-1:-1};
 const schnellArt=()=>{const k=S.schnell[S.hand];return k&&S.items[k]>0?k:null};
-function schnellSetzen(n,k){const o=S.schnell.indexOf(k);if(k&&o>=0)S.schnell[o]=null;S.schnell[n]=k;save()}
+function schnellSetzen(n,k){if(k&&TRUHEN[k]){sfx('no');return}const o=S.schnell.indexOf(k);if(k&&o>=0)S.schnell[o]=null;S.schnell[n]=k;save()}
 function schnellWahl(n){S.hand=S.hand===n?-1:n;const k=S.schnell[n];schnellBild();save();if(S.hand<0){sfx('tick');return toast('Hands free')}
   if(!k){sfx('no');return toast('Slot '+(n+1)+' is empty. Fill it in the inventory (I).')}if(!S.items[k]){sfx('no');return toast("You don't have any "+ITEMS[k][0].toLowerCase()+' right now.')}sfx('tick');toast(ITEMS[k][0]+' in hand')}
 function schnellBau(box){for(let n=0;n<5;n++){const e=document.createElement('button');e.className='slot';e.i=FAECHER+n;const t=document.createElement('u');t.textContent=n+1;e.append(document.createElement('canvas'),t,document.createElement('b'));box.appendChild(e)}}
@@ -7718,6 +7842,7 @@ const MNAME={flasche:'Deposit bottle',dose:'Soda can',tuete:'Chip bag',pizza:'Pi
 const ITEMS=Object.fromEntries(Object.keys(WERT).map(k=>[k,[MNAME[k],'Worth '+euro(WERT[k])+' at the scrap dealer']]));
 for(const k in RUTEN)ITEMS[k]=[RUTEN[k].n,RUTEN[k].t+'. Press E at the pond or in the harbor to fish'];
 for(const k in FISCHE)ITEMS[k]=[FISCHE[k].n,'Worth '+euro(FISCHE[k].wert)+" at Piet's fishing shop"];
+for(const k in TRUHEN)ITEMS[k]=[TRUHEN[k].n,TRUHEN[k].t];
 for(const k in WAREN){const q=WAREN[k];ITEMS[k]=[q.n,q.t+'. '+(q.e?wirkung(k)+(q.b==='trinken'?' after drinking':' after eating'):q.st?'Used by itself when you fish':'You can carry it in your hand')]}
 const wertVon=k=>WERT[k]||FISCHE[k]&&FISCHE[k].wert||0;
 
@@ -7763,8 +7888,8 @@ const cat={x:1530,y:236,face:1}; // Katze Mochi sitzt vor Haus Nr. 7
 function kaffee(){if(geld()<3){sfx('no');return toast('You can\'t afford that. A coffee costs €3.')}pay(-3);S.buff=90;save();ui();toast('Coffee time! You are faster for a while.')}
 function sleep(){fade(()=>{S.time=8*60;S.day++;S.bot={};S.buff=0;liefTick(9999);wetterZeit(480);wetterTick();placeNpcs()},()=>{save();ui();toast(`Good morning! Day ${S.day}. There is fresh trash around town.`)})}
 /* Verkaufen geht nur beim Schrotthändler */
-const muellWert=()=>MUELL.reduce((e,k)=>e+(S.items[k]||0)*WERT[k],0);
-function verkaufen(){const e=muellWert();if(!e){sfx('no');return toast('You aren\'t carrying any trash. Pick it up around town with E.')}let n=0;for(const k of MUELL){n+=S.items[k]||0;delete S.items[k]}sfx('coin');pay(e);toast(n+(n===1?' item':' items')+' sold, +'+euro(e));save();ui()}
+const muellWert=()=>MUELL.reduce((e,k)=>e+(S.items[k]||0)*WERT[k],0),muellErloes=()=>Math.round(muellWert()*(hatTal('muell8')?1.25:1));
+function verkaufen(){const e=muellErloes();if(!e){sfx('no');return toast('You aren\'t carrying any trash. Pick it up around town with E.')}let n=0;for(const k of MUELL){n+=S.items[k]||0;delete S.items[k]}sfx('coin');pay(e);toast(n+(n===1?' item':' items')+' sold, +'+euro(e));save();ui()}
 
 /* ---------- Oberfläche ---------- */
 /* Genau EIN Zustand ist aktiv. Nur er besitzt Klick- und Tastenlistener, und nur sein Fenster ist sichtbar. */
@@ -7794,7 +7919,7 @@ function fade(mid,end){fading=true;clearKeys();$('fade').style.opacity=1;setTime
 function go(id,x,y,dir){sfx('door');fade(()=>{scene=SC[id];P.x=x;P.y=y;P.dir=dir;P.ang=DIRANG[dir];P.z=0;P.vz=0;P.onGround=true;P.chain=1;},()=>{save();ui()})}
 function euro(n){return (n<0?'-':'')+'€'+Math.abs(n).toLocaleString('en-US')}
 function ui(){
-  schnellBild();{const m=S.level>=LEVEL_MAX,z=xpBedarf(S.level+1);$('lvN').textContent='Level '+S.level;$('lvX').textContent=m?'Max level':S.xp+' / '+z+' XP';$('lvB').style.width=(m?100:S.xp/z*100)+'%'}$('money').textContent=euro(S.money);$('konto').textContent=S.konto?'Bank '+euro(S.bank):'Bank: no account';$('konto').className=S.konto?'':'nein';$('clock').textContent=$('hUhr').textContent=$('hGross').textContent=String(S.time/60%24|0).padStart(2,'0')+':'+String(S.time%60|0).padStart(2,'0');
+  schnellBild();{const m=S.level>=LEVEL_MAX,z=xpBedarf(S.level+1);$('lvN').textContent='Level '+S.level;$('lvX').textContent=m?'Max level':Math.floor(S.xp)+' / '+z+' XP';$('lvB').style.width=(m?100:S.xp/z*100)+'%'}$('money').textContent=euro(S.money);$('konto').textContent=S.konto?'Bank '+euro(S.bank):'Bank: no account';$('konto').className=S.konto?'':'nein';$('clock').textContent=$('hUhr').textContent=$('hGross').textContent=String(S.time/60%24|0).padStart(2,'0')+':'+String(S.time%60|0).padStart(2,'0');
   $('hTag').textContent='Day '+S.day;if(HANDY)handyTick();$('mmwrap').style.display=SET.map?'':'none';$('fps').style.display=SET.fps?'':'none';
 }
 /* Handy auf K: liegt über dem laufenden Spiel, man kann damit weiterlaufen. Noch ohne Apps. */
@@ -7803,12 +7928,12 @@ function handy(an=!HANDY){if(an===HANDY)return;HANDY=an;const h=$('handy');h.cla
 function handyZur(){if(APPX)appAuf('kontakte');else if(APP)appAuf('');else handy(false)}
 /* Laden, Tasche */
 let TW=-1,TZ=null,FZEIG=0; // FZEIG = Fach unter Maus oder Tastatur, gewähltes Fach, Ziehen mit der Maus
-function openBag(){TW=-1;TZ=null;FZEIG=0;ordnen();const l=$('bagl');l.innerHTML='';
+function openBag(){$('bag').classList.toggle('gross',hatTal('rucksack'));TW=-1;TZ=null;FZEIG=0;ordnen();const l=$('bagl');l.innerHTML='';
   for(let i=0;i<FAECHER;i++){const e=document.createElement('button');e.className='slot';e.i=i;e.append(document.createElement('canvas'),document.createElement('b'));l.appendChild(e)}
   setState('BAG');bagBild();(l.children[S.faecher.findIndex(q=>q)]||l.children[0]).focus({preventScroll:true})}
 function bagBild(){const f=S.faecher,l=$('bagl').children;let n=0,st=0,w=0;for(let i=0;i<FAECHER;i++){const e=l[i],q=f[i],k=q?q[0]:'';if(q){n++;st+=q[1];w+=q[1]*wertVon(k)}
     if(e.k!==k){e.k=k;const c=e.firstChild;c.style.visibility=k?'':'hidden';if(k)icon(c,k)}e.lastChild.textContent=q?q[1]:'';e.classList.toggle('leer',!q);e.classList.toggle('voll',!!q&&q[1]>=STAPEL);e.classList.toggle('wahl',i===TW);e.setAttribute('aria-label',q?ITEMS[k][0]+', '+q[1]+' pcs':'Empty slot')}
-  $('bagz').textContent=n+' of '+FAECHER+' slots used'+(st?', '+st+(st===1?' item':' items')+(w?', trash and fish worth '+euro(w):''):'');$('bagT').disabled=!(TW>=0&&f[TW]&&f[TW][1]>1&&f.some(q=>!q));{const q=TW>=0&&f[TW],e=q&&WAREN[q[0]]&&WAREN[q[0]].e;$('bagE').hidden=!e;if(e)$('bagE').textContent=essWort(q[0])}schnellBild();for(const e of $('bags').children)e.classList.toggle('wahl',TW>=0&&e.k===(f[TW]||[])[0]);bagText(TW)}
+  $('bagz').textContent=n+' of '+FAECHER+' slots used'+(st?', '+st+(st===1?' item':' items')+(w?', trash and fish worth '+euro(w):''):'');$('bagT').disabled=!(TW>=0&&f[TW]&&f[TW][1]>1&&f.some(q=>!q));{const q=TW>=0&&f[TW],e=q&&(TRUHEN[q[0]]||WAREN[q[0]]&&WAREN[q[0]].e);$('bagE').hidden=!e;if(e)$('bagE').textContent=TRUHEN[q[0]]?'Open':essWort(q[0])}schnellBild();for(const e of $('bags').children)e.classList.toggle('wahl',TW>=0&&e.k===(f[TW]||[])[0]);bagText(TW)}
 function bagText(i){if(i>=FAECHER){const k=S.schnell[i-FAECHER];$('bagd').textContent=k?'Key '+(i-FAECHER+1)+': '+ITEMS[k][0]+'. Click to clear the slot.':'Key '+(i-FAECHER+1)+' is free. Drag an item here.';return}const q=S.faecher[i];$('bagd').textContent=q?ITEMS[q[0]][0]+' ('+q[1]+' of '+STAPEL+'): '+ITEMS[q[0]][1]+'.'+(TW>=0?' Now pick the target or press 1 to 5.':''):Object.keys(S.items).length?'Click a slot and then its target, or drag it there. Press 1 to 5 to put it on the hotbar.':'Your inventory is empty. There is trash all over town, pick it up with E.'}
 function bagLegen(a,b){const q=S.faecher[a];if(b<FAECHER)umlegen(a,b);else if(q)schnellSetzen(b-FAECHER,q[0]);save()}
 function bagKlick(i){if(TW<0&&i>=FAECHER)schnellSetzen(i-FAECHER,null);else if(TW<0){if(S.faecher[i])TW=i}else{bagLegen(TW,i);TW=-1}sfx('tick');bagBild()}
@@ -7820,7 +7945,7 @@ function bagEreignisse(on){const l=$('bagl'),sl=$('bags'),alle=[...l.children,..
   on(window,'pointerup',e=>ende(e));on(window,'pointercancel',e=>ende(e,true));
   for(const x of[l,sl])on(x,'click',e=>{const s=e.target.closest('.slot');if(s&&performance.now()-TZW>60)bagKlick(s.i)});
   const info=e=>{const s=e.target.closest('.slot');if(s){FZEIG=s.i;if(TW<0)bagText(s.i)}};for(const x of[l,sl]){on(x,'pointerover',info);on(x,'focusin',info)}
-  on('bagS','click',()=>{sortieren();TW=-1;save();bagBild()});on('bagE','click',()=>{const q=S.faecher[TW];if(q&&essen(q[0])){if(!S.faecher[TW])TW=-1;bagBild();$('bagd').textContent='You feel faster now.'}});on('bagT','click',()=>{teilen(TW);TW=-1;save();bagBild()})}
+  on('bagS','click',()=>{sortieren();TW=-1;save();bagBild()});on('bagE','click',()=>{const q=S.faecher[TW],t=q&&(TRUHEN[q[0]]?truheOeffnen(q[0]):essen(q[0])&&'You feel faster now.');if(t){if(!S.faecher[TW])TW=-1;bagBild();$('bagd').textContent=t}});on('bagT','click',()=>{teilen(TW);TW=-1;save();bagBild()})}
 /* Pfeiltasten gehen Fach für Fach durch das Raster */
 function bagTaste(e){const n=schnellTaste(e);if(n>=0){e.preventDefault();const q=e.repeat?null:S.faecher[TW>=0?TW:FZEIG];if(q){schnellSetzen(n,S.schnell[n]===q[0]?null:q[0]);TW=-1;sfx('tick');bagBild()}return true}
   const d={ArrowLeft:-1,ArrowRight:1,ArrowUp:-1,ArrowDown:1}[e.code],a=document.activeElement;if(!d||!a||!a.closest('#bagl'))return false;const l=$('bagl'),sp=getComputedStyle(l).gridTemplateColumns.split(' ').length,z=a.i+(/Up|Down/.test(e.code)?d*sp:d);if(z>=FAECHER)return false;if(z>=0){e.preventDefault();l.children[z].focus()}return true}
@@ -7965,7 +8090,7 @@ function update(dt){
   P.auf=P.onGround?aufAuto:null;
   KAM.ruhe+=dt;
   const lz=run||P.chain>1.3?1:0;P.lauf=P.war?P.lauf+(lz-P.lauf)*(1-Math.exp(-9*dt)):lz;if(Math.abs(P.lauf-lz)<.004)P.lauf=lz;P.war=P.moving; // weicher Übergang zwischen Laufen und Rennen
-  if(P.moving){const sp=(run||P.lauf>0&&P.chain<=1.3?MOVE.WALK+(MOVE.RUN-MOVE.WALK)*P.lauf:MOVE.WALK)*P.chain*(S.buff>0?1.25:1)*(S.schuhe?1.1:1);
+  if(P.moving){const sp=(run||P.lauf>0&&P.chain<=1.3?MOVE.WALK+(MOVE.RUN-MOVE.WALK)*P.lauf:MOVE.WALK)*P.chain*(S.buff>0?1.25:1)*(S.schuhe?1.1:1)*(hatTal('laufen')?1.25:1);
     // W läuft dorthin, wohin die Kamera schaut, A und D zur Seite
     const fx=Math.cos(KAM.yaw),fy=Math.sin(KAM.yaw),wx=-fy*ix-fx*iy,wy=fx*ix-fy*iy,l=Math.hypot(wx,wy),m=Math.min(1,l)/l*sp*dt;if(!FLUG.an)step(wx*m,wy*m);
     const za=Math.atan2(wy,wx);P.ang=P.ang===undefined?za:P.ang+wink(za-P.ang)*Math.min(1,dt*14);
